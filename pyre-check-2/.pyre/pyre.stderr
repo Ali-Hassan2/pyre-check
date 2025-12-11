@@ -1,0 +1,1755 @@
+2025-12-11 13:30:30,126 [PID 1019] INFO No binary specified, looking for `pyre.bin` in PATH
+2025-12-11 13:30:30,127 [PID 1019] INFO Pyre binary is located at `/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/bin/pyre.bin`
+2025-12-11 13:30:30,128 [PID 1019] WARNING '/home/alihassan-2/pyre-check-linux/pyre-check-2/src' does not match any paths.
+2025-12-11 13:30:30,128 [PID 1019] WARNING Pyre did not find an existent source directory.
+2025-12-11 13:30:30,128 [PID 1019] INFO Could not determine the number of Pyre workers from configuration. Auto-set the value to 5.
+2025-12-11 13:30:30,129 [PID 1019] INFO No typeshed specified, looking for it...
+2025-12-11 13:30:30,129 [PID 1019] INFO Found: `/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed`
+2025-12-11 13:30:30,131 [PID 1019] INFO Writing arguments into /tmp/pyre_arguments_uv_qivuv.json...
+2025-12-11 13:30:30,131 [PID 1019] DEBUG Arguments:
+{
+  "source_paths": {
+    "kind": "simple",
+    "paths": []
+  },
+  "search_paths": [
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stdlib",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/ExifRead",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/PyMySQL",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/PyYAML",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/aiofiles",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/chevron",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/colorama",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/ldap3",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/mysqlclient",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/paramiko",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/psycopg2",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/pycurl",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/python-dateutil",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/pytz",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/regex",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/requests",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/retry",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/tqdm",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/ujson"
+  ],
+  "excludes": [],
+  "checked_directory_allowlist": [],
+  "checked_directory_blocklist": [
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv.*",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/.*site-packages.*"
+  ],
+  "extensions": [],
+  "log_path": "/home/alihassan-2/pyre-check-linux/pyre-check-2/.pyre",
+  "global_root": "/home/alihassan-2/pyre-check-linux/pyre-check-2",
+  "debug": false,
+  "python_version": {
+    "major": 3,
+    "minor": 12,
+    "micro": 3
+  },
+  "system_platform": "linux",
+  "shared_memory": {},
+  "parallel": true,
+  "number_of_workers": 5,
+  "additional_logging_sections": [],
+  "show_error_traces": false,
+  "strict": false
+}
+2025-12-11 13:30:30,164 [PID 1019] PERFORMANCE  Initialized shared memory (heap size: 8589934592, dep table pow: 1, hash table pow: 26): 0.001s
+2025-12-11 13:30:30,174 [PID 1019] PERFORMANCE  Initialized multiprocessing workers (workers: 5): 0.005s
+2025-12-11 13:30:30,175 [PID 1019] INFO  Building module tracker...
+2025-12-11 13:30:30,227 [PID 1019] PERFORMANCE  Module tracker built: 0.051s
+2025-12-11 13:30:30,227 [PID 1019] PERFORMANCE  Full environment built: 0.051s
+2025-12-11 13:30:30,227 [PID 1019] INFO  Collecting all definitions...
+2025-12-11 13:30:30,227 [PID 1019] PERFORMANCE  Collected definitions (defines: 0): 0.000s
+2025-12-11 13:30:30,227 [PID 1019] INFO  Checking 0 functions...
+2025-12-11 13:30:30,228 [PID 1019] PERFORMANCE  Check_TypeCheck: 0.000s
+2025-12-11 13:30:30,228 [PID 1019] MEMORY  Shared memory size post-typecheck (size: 0)
+2025-12-11 13:30:30,228 [PID 1019] INFO  Postprocessing 0 sources...
+2025-12-11 13:30:30,228 [PID 1019] PERFORMANCE  Check_Postprocessing: 0.000s
+2025-12-11 13:30:30,228 [PID 1019] PERFORMANCE  Check (request kind: FullCheck): 0.051s
+2025-12-11 13:30:30,239 [PID 1019] SUCCESS No type errors found
+2025-12-11 13:30:31,344 [PID 1050] INFO No binary specified, looking for `pyre.bin` in PATH
+2025-12-11 13:30:31,345 [PID 1050] INFO Pyre binary is located at `/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/bin/pyre.bin`
+2025-12-11 13:30:31,345 [PID 1050] INFO Could not determine the number of Pyre workers from configuration. Auto-set the value to 5.
+2025-12-11 13:30:31,345 [PID 1050] INFO No typeshed specified, looking for it...
+2025-12-11 13:30:31,345 [PID 1050] INFO Found: `/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed`
+2025-12-11 13:30:31,346 [PID 1050] INFO Writing arguments into /tmp/pyre_arguments_nm3off7o.json...
+2025-12-11 13:30:31,347 [PID 1050] DEBUG Arguments:
+{
+  "source_paths": {
+    "kind": "simple",
+    "paths": [
+      "/home/alihassan-2/pyre-check-linux/pyre-check-2/src"
+    ]
+  },
+  "search_paths": [
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stdlib",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/ExifRead",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/PyMySQL",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/PyYAML",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/aiofiles",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/chevron",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/colorama",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/ldap3",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/mysqlclient",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/paramiko",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/psycopg2",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/pycurl",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/python-dateutil",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/pytz",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/regex",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/requests",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/retry",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/tqdm",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/ujson"
+  ],
+  "excludes": [],
+  "checked_directory_allowlist": [
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/src"
+  ],
+  "checked_directory_blocklist": [
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv.*",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/.*site-packages.*"
+  ],
+  "extensions": [],
+  "log_path": "/home/alihassan-2/pyre-check-linux/pyre-check-2/.pyre",
+  "global_root": "/home/alihassan-2/pyre-check-linux/pyre-check-2",
+  "debug": false,
+  "python_version": {
+    "major": 3,
+    "minor": 12,
+    "micro": 3
+  },
+  "system_platform": "linux",
+  "shared_memory": {},
+  "parallel": true,
+  "number_of_workers": 5,
+  "additional_logging_sections": [],
+  "show_error_traces": false,
+  "strict": false
+}
+2025-12-11 13:30:31,379 [PID 1050] PERFORMANCE  Initialized shared memory (heap size: 8589934592, dep table pow: 1, hash table pow: 26): 0.001s
+2025-12-11 13:30:31,389 [PID 1050] PERFORMANCE  Initialized multiprocessing workers (workers: 5): 0.003s
+2025-12-11 13:30:31,390 [PID 1050] INFO  Building module tracker...
+2025-12-11 13:30:31,421 [PID 1050] PERFORMANCE  Module tracker built: 0.034s
+2025-12-11 13:30:31,421 [PID 1050] PERFORMANCE  Full environment built: 0.035s
+2025-12-11 13:30:31,421 [PID 1050] INFO  Collecting all definitions...
+2025-12-11 13:30:31,514 [PID 1050] PERFORMANCE  Collected definitions (defines: 2): 0.089s
+2025-12-11 13:30:31,514 [PID 1050] INFO  Checking 2 functions...
+2025-12-11 13:30:31,866 [PID 1050] INFO  Processed 2 of 2 functions
+2025-12-11 13:30:31,866 [PID 1050] PERFORMANCE  Check_TypeCheck: 0.352s
+2025-12-11 13:30:31,866 [PID 1050] MEMORY  Shared memory size post-typecheck (size: 0)
+2025-12-11 13:30:31,866 [PID 1050] INFO  Postprocessing 1 sources...
+2025-12-11 13:30:31,908 [PID 1050] INFO  Postprocessed 1 of 1 sources
+2025-12-11 13:30:31,908 [PID 1050] PERFORMANCE  Check_Postprocessing: 0.044s
+2025-12-11 13:30:31,908 [PID 1050] PERFORMANCE  Check (request kind: FullCheck): 0.521s
+2025-12-11 13:30:31,919 [PID 1050] ERROR Found 1 type error!
+2025-12-11 14:15:54,788 [PID 5951] INFO No binary specified, looking for `pyre.bin` in PATH
+2025-12-11 14:15:54,789 [PID 5951] INFO Pyre binary is located at `/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/bin/pyre.bin`
+2025-12-11 14:15:54,790 [PID 5951] INFO Could not determine the number of Pyre workers from configuration. Auto-set the value to 5.
+2025-12-11 14:15:54,791 [PID 5951] INFO No typeshed specified, looking for it...
+2025-12-11 14:15:54,791 [PID 5951] INFO Found: `/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed`
+2025-12-11 14:15:54,796 [PID 5951] INFO Writing arguments into /tmp/pyre_arguments_m8vtjhhg.json...
+2025-12-11 14:15:54,797 [PID 5951] DEBUG Arguments:
+{
+  "source_paths": {
+    "kind": "simple",
+    "paths": [
+      "/home/alihassan-2/pyre-check-linux/pyre-check-2/src"
+    ]
+  },
+  "search_paths": [
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stdlib",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/ExifRead",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/PyMySQL",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/PyYAML",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/aiofiles",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/chevron",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/colorama",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/ldap3",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/mysqlclient",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/paramiko",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/psycopg2",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/pycurl",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/python-dateutil",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/pytz",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/regex",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/requests",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/retry",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/tqdm",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/ujson"
+  ],
+  "excludes": [],
+  "checked_directory_allowlist": [
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/src"
+  ],
+  "checked_directory_blocklist": [
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv.*",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/.*site-packages.*"
+  ],
+  "extensions": [],
+  "log_path": "/home/alihassan-2/pyre-check-linux/pyre-check-2/.pyre",
+  "global_root": "/home/alihassan-2/pyre-check-linux/pyre-check-2",
+  "debug": false,
+  "python_version": {
+    "major": 3,
+    "minor": 12,
+    "micro": 3
+  },
+  "system_platform": "linux",
+  "shared_memory": {},
+  "parallel": true,
+  "number_of_workers": 5,
+  "additional_logging_sections": [],
+  "show_error_traces": false,
+  "strict": false
+}
+2025-12-11 14:15:55,491 [PID 5951] PERFORMANCE  Initialized shared memory (heap size: 8589934592, dep table pow: 1, hash table pow: 26): 0.008s
+2025-12-11 14:15:55,491 [PID 5951] PERFORMANCE  Initialized multiprocessing workers (workers: 5): 0.004s
+2025-12-11 14:15:55,502 [PID 5951] INFO  Building module tracker...
+2025-12-11 14:15:55,585 [PID 5951] PERFORMANCE  Module tracker built: 0.082s
+2025-12-11 14:15:55,585 [PID 5951] PERFORMANCE  Full environment built: 0.086s
+2025-12-11 14:15:55,585 [PID 5951] INFO  Collecting all definitions...
+2025-12-11 14:15:55,968 [PID 5951] PERFORMANCE  Collected definitions (defines: 14): 0.382s
+2025-12-11 14:15:55,969 [PID 5951] INFO  Checking 14 functions...
+2025-12-11 14:15:56,514 [PID 5951] INFO  Processed 2 of 14 functions
+2025-12-11 14:15:56,515 [PID 5951] INFO  Processed 4 of 14 functions
+2025-12-11 14:15:56,652 [PID 5951] INFO  Processed 6 of 14 functions
+2025-12-11 14:15:56,653 [PID 5951] INFO  Processed 8 of 14 functions
+2025-12-11 14:15:56,664 [PID 5951] INFO  Processed 10 of 14 functions
+2025-12-11 14:15:56,718 [PID 5951] INFO  Processed 12 of 14 functions
+2025-12-11 14:15:56,739 [PID 5951] INFO  Processed 14 of 14 functions
+2025-12-11 14:15:56,740 [PID 5951] PERFORMANCE  Check_TypeCheck: 0.768s
+2025-12-11 14:15:56,740 [PID 5951] MEMORY  Shared memory size post-typecheck (size: 0)
+2025-12-11 14:15:56,741 [PID 5951] INFO  Postprocessing 6 sources...
+2025-12-11 14:15:56,793 [PID 5951] INFO  Postprocessed 2 of 6 sources
+2025-12-11 14:15:56,794 [PID 5951] INFO  Postprocessed 4 of 6 sources
+2025-12-11 14:15:56,794 [PID 5951] INFO  Postprocessed 6 of 6 sources
+2025-12-11 14:15:56,794 [PID 5951] PERFORMANCE  Check_Postprocessing: 0.056s
+2025-12-11 14:15:56,794 [PID 5951] PERFORMANCE  Check (request kind: FullCheck): 1.296s
+2025-12-11 14:15:56,806 [PID 5951] ERROR Found 2 type errors!
+2025-12-11 14:16:06,451 [PID 6044] INFO No binary specified, looking for `pyre.bin` in PATH
+2025-12-11 14:16:06,452 [PID 6044] INFO Pyre binary is located at `/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/bin/pyre.bin`
+2025-12-11 14:16:06,453 [PID 6044] INFO Could not determine the number of Pyre workers from configuration. Auto-set the value to 5.
+2025-12-11 14:16:06,453 [PID 6044] INFO No typeshed specified, looking for it...
+2025-12-11 14:16:06,454 [PID 6044] INFO Found: `/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed`
+2025-12-11 14:16:06,455 [PID 6044] INFO Writing arguments into /tmp/pyre_arguments_8pe75143.json...
+2025-12-11 14:16:06,456 [PID 6044] DEBUG Arguments:
+{
+  "source_paths": {
+    "kind": "simple",
+    "paths": [
+      "/home/alihassan-2/pyre-check-linux/pyre-check-2/src"
+    ]
+  },
+  "search_paths": [
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stdlib",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/ExifRead",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/PyMySQL",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/PyYAML",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/aiofiles",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/chevron",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/colorama",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/ldap3",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/mysqlclient",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/paramiko",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/psycopg2",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/pycurl",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/python-dateutil",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/pytz",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/regex",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/requests",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/retry",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/tqdm",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/ujson"
+  ],
+  "excludes": [],
+  "checked_directory_allowlist": [
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/src"
+  ],
+  "checked_directory_blocklist": [
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv.*",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/.*site-packages.*"
+  ],
+  "extensions": [],
+  "log_path": "/home/alihassan-2/pyre-check-linux/pyre-check-2/.pyre",
+  "global_root": "/home/alihassan-2/pyre-check-linux/pyre-check-2",
+  "debug": false,
+  "python_version": {
+    "major": 3,
+    "minor": 12,
+    "micro": 3
+  },
+  "shared_memory": {},
+  "parallel": true,
+  "number_of_workers": 5,
+  "infer_self_tito": true,
+  "infer_argument_tito": false,
+  "no_verify": false,
+  "verify_dsl": false,
+  "verify_taint_config_only": false,
+  "strict": false,
+  "taint_model_paths": [],
+  "use_cache": false,
+  "build_cache_only": false,
+  "check_invariants": false,
+  "limit_entrypoints": false,
+  "compact_ocaml_heap": false,
+  "saved_state": {
+    "watchman_root": null,
+    "project_name": null,
+    "preset": null,
+    "cache_critical_files": []
+  },
+  "compute_coverage": false
+}
+2025-12-11 14:16:06,550 [PID 6044] PERFORMANCE  Initialized shared memory (heap size: 8589934592, dep table pow: 1, hash table pow: 26): 0.002s
+2025-12-11 14:16:06,561 [PID 6044] PERFORMANCE  Initialized multiprocessing workers (workers: 5): 0.006s
+2025-12-11 14:16:06,562 [PID 6044] INFO  Initializing and verifying taint configuration...
+2025-12-11 14:16:06,564 [PID 6044] ERROR Found 1 taint configuration error!
+2025-12-11 14:18:40,014 [PID 6169] INFO No binary specified, looking for `pyre.bin` in PATH
+2025-12-11 14:18:40,015 [PID 6169] INFO Pyre binary is located at `/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/bin/pyre.bin`
+2025-12-11 14:18:40,016 [PID 6169] INFO Could not determine the number of Pyre workers from configuration. Auto-set the value to 5.
+2025-12-11 14:18:40,016 [PID 6169] INFO No typeshed specified, looking for it...
+2025-12-11 14:18:40,016 [PID 6169] INFO Found: `/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed`
+2025-12-11 14:18:40,017 [PID 6169] INFO Writing arguments into /tmp/pyre_arguments_xsm2x3fi.json...
+2025-12-11 14:18:40,018 [PID 6169] DEBUG Arguments:
+{
+  "source_paths": {
+    "kind": "simple",
+    "paths": [
+      "/home/alihassan-2/pyre-check-linux/pyre-check-2/src"
+    ]
+  },
+  "search_paths": [
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stdlib",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/ExifRead",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/PyMySQL",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/PyYAML",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/aiofiles",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/chevron",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/colorama",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/ldap3",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/mysqlclient",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/paramiko",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/psycopg2",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/pycurl",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/python-dateutil",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/pytz",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/regex",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/requests",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/retry",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/tqdm",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/ujson"
+  ],
+  "excludes": [],
+  "checked_directory_allowlist": [
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/src"
+  ],
+  "checked_directory_blocklist": [
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv.*",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/.*site-packages.*"
+  ],
+  "extensions": [],
+  "log_path": "/home/alihassan-2/pyre-check-linux/pyre-check-2/.pyre",
+  "global_root": "/home/alihassan-2/pyre-check-linux/pyre-check-2",
+  "debug": false,
+  "python_version": {
+    "major": 3,
+    "minor": 12,
+    "micro": 3
+  },
+  "shared_memory": {},
+  "parallel": true,
+  "number_of_workers": 5,
+  "infer_self_tito": true,
+  "infer_argument_tito": false,
+  "no_verify": false,
+  "verify_dsl": false,
+  "verify_taint_config_only": false,
+  "strict": false,
+  "taint_model_paths": [],
+  "use_cache": false,
+  "build_cache_only": false,
+  "check_invariants": false,
+  "limit_entrypoints": false,
+  "compact_ocaml_heap": false,
+  "saved_state": {
+    "watchman_root": null,
+    "project_name": null,
+    "preset": null,
+    "cache_critical_files": []
+  },
+  "compute_coverage": false
+}
+2025-12-11 14:18:40,071 [PID 6169] PERFORMANCE  Initialized shared memory (heap size: 8589934592, dep table pow: 1, hash table pow: 26): 0.001s
+2025-12-11 14:18:40,082 [PID 6169] PERFORMANCE  Initialized multiprocessing workers (workers: 5): 0.003s
+2025-12-11 14:18:40,082 [PID 6169] INFO  Initializing and verifying taint configuration...
+2025-12-11 14:18:40,082 [PID 6169] ERROR Found 1 taint configuration error!
+2025-12-11 14:19:22,853 [PID 6269] INFO No binary specified, looking for `pyre.bin` in PATH
+2025-12-11 14:19:22,854 [PID 6269] INFO Pyre binary is located at `/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/bin/pyre.bin`
+2025-12-11 14:19:22,855 [PID 6269] INFO Could not determine the number of Pyre workers from configuration. Auto-set the value to 5.
+2025-12-11 14:19:22,855 [PID 6269] INFO No typeshed specified, looking for it...
+2025-12-11 14:19:22,856 [PID 6269] INFO Found: `/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed`
+2025-12-11 14:19:22,857 [PID 6269] INFO Writing arguments into /tmp/pyre_arguments_ghv8mlli.json...
+2025-12-11 14:19:22,857 [PID 6269] DEBUG Arguments:
+{
+  "source_paths": {
+    "kind": "simple",
+    "paths": [
+      "/home/alihassan-2/pyre-check-linux/pyre-check-2/src"
+    ]
+  },
+  "search_paths": [
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stdlib",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/ExifRead",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/PyMySQL",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/PyYAML",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/aiofiles",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/chevron",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/colorama",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/ldap3",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/mysqlclient",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/paramiko",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/psycopg2",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/pycurl",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/python-dateutil",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/pytz",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/regex",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/requests",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/retry",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/tqdm",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/ujson"
+  ],
+  "excludes": [],
+  "checked_directory_allowlist": [
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/src"
+  ],
+  "checked_directory_blocklist": [
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv.*",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/.*site-packages.*"
+  ],
+  "extensions": [],
+  "log_path": "/home/alihassan-2/pyre-check-linux/pyre-check-2/.pyre",
+  "global_root": "/home/alihassan-2/pyre-check-linux/pyre-check-2",
+  "debug": false,
+  "python_version": {
+    "major": 3,
+    "minor": 12,
+    "micro": 3
+  },
+  "shared_memory": {},
+  "parallel": true,
+  "number_of_workers": 5,
+  "infer_self_tito": true,
+  "infer_argument_tito": false,
+  "no_verify": false,
+  "verify_dsl": false,
+  "verify_taint_config_only": false,
+  "strict": false,
+  "taint_model_paths": [
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/taint"
+  ],
+  "use_cache": false,
+  "build_cache_only": false,
+  "check_invariants": false,
+  "limit_entrypoints": false,
+  "compact_ocaml_heap": false,
+  "saved_state": {
+    "watchman_root": null,
+    "project_name": null,
+    "preset": null,
+    "cache_critical_files": []
+  },
+  "compute_coverage": false
+}
+2025-12-11 14:19:22,920 [PID 6269] PERFORMANCE  Initialized shared memory (heap size: 8589934592, dep table pow: 1, hash table pow: 26): 0.002s
+2025-12-11 14:19:22,931 [PID 6269] PERFORMANCE  Initialized multiprocessing workers (workers: 5): 0.003s
+2025-12-11 14:19:22,932 [PID 6269] INFO  Initializing and verifying taint configuration...
+2025-12-11 14:19:22,937 [PID 6269] ERROR Found 1 taint configuration error!
+2025-12-11 14:21:36,441 [PID 6375] INFO No binary specified, looking for `pyre.bin` in PATH
+2025-12-11 14:21:36,442 [PID 6375] INFO Pyre binary is located at `/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/bin/pyre.bin`
+2025-12-11 14:21:36,442 [PID 6375] INFO Could not determine the number of Pyre workers from configuration. Auto-set the value to 5.
+2025-12-11 14:21:36,443 [PID 6375] INFO No typeshed specified, looking for it...
+2025-12-11 14:21:36,443 [PID 6375] INFO Found: `/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed`
+2025-12-11 14:21:36,445 [PID 6375] INFO Writing arguments into /tmp/pyre_arguments_ct4xgyd8.json...
+2025-12-11 14:21:36,445 [PID 6375] DEBUG Arguments:
+{
+  "source_paths": {
+    "kind": "simple",
+    "paths": [
+      "/home/alihassan-2/pyre-check-linux/pyre-check-2/src"
+    ]
+  },
+  "search_paths": [
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stdlib",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/ExifRead",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/PyMySQL",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/PyYAML",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/aiofiles",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/chevron",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/colorama",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/ldap3",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/mysqlclient",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/paramiko",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/psycopg2",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/pycurl",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/python-dateutil",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/pytz",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/regex",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/requests",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/retry",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/tqdm",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/ujson"
+  ],
+  "excludes": [],
+  "checked_directory_allowlist": [
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/src"
+  ],
+  "checked_directory_blocklist": [
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv.*",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/.*site-packages.*"
+  ],
+  "extensions": [],
+  "log_path": "/home/alihassan-2/pyre-check-linux/pyre-check-2/.pyre",
+  "global_root": "/home/alihassan-2/pyre-check-linux/pyre-check-2",
+  "debug": false,
+  "python_version": {
+    "major": 3,
+    "minor": 12,
+    "micro": 3
+  },
+  "shared_memory": {},
+  "parallel": true,
+  "number_of_workers": 5,
+  "infer_self_tito": true,
+  "infer_argument_tito": false,
+  "no_verify": false,
+  "verify_dsl": false,
+  "verify_taint_config_only": false,
+  "strict": false,
+  "taint_model_paths": [
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/taint"
+  ],
+  "use_cache": false,
+  "build_cache_only": false,
+  "check_invariants": false,
+  "limit_entrypoints": false,
+  "compact_ocaml_heap": false,
+  "saved_state": {
+    "watchman_root": null,
+    "project_name": null,
+    "preset": null,
+    "cache_critical_files": []
+  },
+  "compute_coverage": false
+}
+2025-12-11 14:21:36,509 [PID 6375] PERFORMANCE  Initialized shared memory (heap size: 8589934592, dep table pow: 1, hash table pow: 26): 0.003s
+2025-12-11 14:21:36,509 [PID 6375] PERFORMANCE  Initialized multiprocessing workers (workers: 5): 0.004s
+2025-12-11 14:21:36,509 [PID 6375] INFO  Initializing and verifying taint configuration...
+2025-12-11 14:21:36,520 [PID 6375] INFO  Initialized and verified taint configuration: 0.000s
+2025-12-11 14:21:36,521 [PID 6375] PERFORMANCE  Initialized and verified taint configuration: 0.000s
+2025-12-11 14:21:36,521 [PID 6375] INFO  Verifying model syntax...
+2025-12-11 14:21:36,521 [PID 6375] INFO  Finding taint models in `/home/alihassan-2/pyre-check-linux/pyre-check-2/taint`.
+2025-12-11 14:21:36,528 [PID 6375] ERROR Found 1 model verification error!
+2025-12-11 14:21:36,528 [PID 6375] WARNING Hint: use --no-verify to silence these errors
+2025-12-11 14:21:32,210 [PID 6430] INFO No binary specified, looking for `pyre.bin` in PATH
+2025-12-11 14:21:32,211 [PID 6430] INFO Pyre binary is located at `/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/bin/pyre.bin`
+2025-12-11 14:21:32,211 [PID 6430] INFO Could not determine the number of Pyre workers from configuration. Auto-set the value to 5.
+2025-12-11 14:21:32,212 [PID 6430] INFO No typeshed specified, looking for it...
+2025-12-11 14:21:32,212 [PID 6430] INFO Found: `/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed`
+2025-12-11 14:21:32,213 [PID 6430] INFO Writing arguments into /tmp/pyre_arguments_l968s318.json...
+2025-12-11 14:21:32,213 [PID 6430] DEBUG Arguments:
+{
+  "source_paths": {
+    "kind": "simple",
+    "paths": [
+      "/home/alihassan-2/pyre-check-linux/pyre-check-2/src"
+    ]
+  },
+  "search_paths": [
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stdlib",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/ExifRead",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/PyMySQL",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/PyYAML",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/aiofiles",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/chevron",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/colorama",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/ldap3",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/mysqlclient",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/paramiko",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/psycopg2",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/pycurl",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/python-dateutil",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/pytz",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/regex",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/requests",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/retry",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/tqdm",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/ujson"
+  ],
+  "excludes": [],
+  "checked_directory_allowlist": [
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/src"
+  ],
+  "checked_directory_blocklist": [
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv.*",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/.*site-packages.*"
+  ],
+  "extensions": [],
+  "log_path": "/home/alihassan-2/pyre-check-linux/pyre-check-2/.pyre",
+  "global_root": "/home/alihassan-2/pyre-check-linux/pyre-check-2",
+  "debug": false,
+  "python_version": {
+    "major": 3,
+    "minor": 12,
+    "micro": 3
+  },
+  "shared_memory": {},
+  "parallel": true,
+  "number_of_workers": 5,
+  "infer_self_tito": true,
+  "infer_argument_tito": false,
+  "no_verify": false,
+  "verify_dsl": false,
+  "verify_taint_config_only": false,
+  "strict": false,
+  "taint_model_paths": [
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/taint"
+  ],
+  "use_cache": false,
+  "build_cache_only": false,
+  "check_invariants": false,
+  "limit_entrypoints": false,
+  "compact_ocaml_heap": false,
+  "saved_state": {
+    "watchman_root": null,
+    "project_name": null,
+    "preset": null,
+    "cache_critical_files": []
+  },
+  "compute_coverage": false
+}
+2025-12-11 14:21:32,266 [PID 6430] PERFORMANCE  Initialized shared memory (heap size: 8589934592, dep table pow: 1, hash table pow: 26): 0.001s
+2025-12-11 14:21:32,267 [PID 6430] PERFORMANCE  Initialized multiprocessing workers (workers: 5): 0.003s
+2025-12-11 14:21:32,267 [PID 6430] INFO  Initializing and verifying taint configuration...
+2025-12-11 14:21:32,267 [PID 6430] INFO  Initialized and verified taint configuration: 0.000s
+2025-12-11 14:21:32,267 [PID 6430] PERFORMANCE  Initialized and verified taint configuration: 0.000s
+2025-12-11 14:21:32,268 [PID 6430] INFO  Verifying model syntax...
+2025-12-11 14:21:32,268 [PID 6430] INFO  Finding taint models in `/home/alihassan-2/pyre-check-linux/pyre-check-2/taint`.
+2025-12-11 14:21:32,274 [PID 6430] ERROR Found 1 model verification error!
+2025-12-11 14:21:32,274 [PID 6430] WARNING Hint: use --no-verify to silence these errors
+2025-12-11 14:23:32,528 [PID 6510] INFO No binary specified, looking for `pyre.bin` in PATH
+2025-12-11 14:23:32,529 [PID 6510] INFO Pyre binary is located at `/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/bin/pyre.bin`
+2025-12-11 14:23:32,531 [PID 6510] INFO Could not determine the number of Pyre workers from configuration. Auto-set the value to 5.
+2025-12-11 14:23:32,531 [PID 6510] INFO No typeshed specified, looking for it...
+2025-12-11 14:23:32,534 [PID 6510] INFO Found: `/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed`
+2025-12-11 14:23:32,539 [PID 6510] INFO Writing arguments into /tmp/pyre_arguments_fypbhhjx.json...
+2025-12-11 14:23:32,541 [PID 6510] DEBUG Arguments:
+{
+  "source_paths": {
+    "kind": "simple",
+    "paths": [
+      "/home/alihassan-2/pyre-check-linux/pyre-check-2/src"
+    ]
+  },
+  "search_paths": [
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stdlib",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/ExifRead",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/PyMySQL",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/PyYAML",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/aiofiles",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/chevron",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/colorama",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/ldap3",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/mysqlclient",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/paramiko",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/psycopg2",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/pycurl",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/python-dateutil",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/pytz",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/regex",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/requests",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/retry",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/tqdm",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/ujson"
+  ],
+  "excludes": [],
+  "checked_directory_allowlist": [
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/src"
+  ],
+  "checked_directory_blocklist": [
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv.*",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/.*site-packages.*"
+  ],
+  "extensions": [],
+  "log_path": "/home/alihassan-2/pyre-check-linux/pyre-check-2/.pyre",
+  "global_root": "/home/alihassan-2/pyre-check-linux/pyre-check-2",
+  "debug": false,
+  "python_version": {
+    "major": 3,
+    "minor": 12,
+    "micro": 3
+  },
+  "shared_memory": {},
+  "parallel": true,
+  "number_of_workers": 5,
+  "infer_self_tito": true,
+  "infer_argument_tito": false,
+  "no_verify": false,
+  "verify_dsl": false,
+  "verify_taint_config_only": false,
+  "strict": false,
+  "taint_model_paths": [
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/taint"
+  ],
+  "use_cache": false,
+  "build_cache_only": false,
+  "check_invariants": false,
+  "limit_entrypoints": false,
+  "compact_ocaml_heap": false,
+  "saved_state": {
+    "watchman_root": null,
+    "project_name": null,
+    "preset": null,
+    "cache_critical_files": []
+  },
+  "compute_coverage": false
+}
+2025-12-11 14:23:32,605 [PID 6510] PERFORMANCE  Initialized shared memory (heap size: 8589934592, dep table pow: 1, hash table pow: 26): 0.002s
+2025-12-11 14:23:32,605 [PID 6510] PERFORMANCE  Initialized multiprocessing workers (workers: 5): 0.005s
+2025-12-11 14:23:32,605 [PID 6510] INFO  Initializing and verifying taint configuration...
+2025-12-11 14:23:32,606 [PID 6510] INFO  Initialized and verified taint configuration: 0.000s
+2025-12-11 14:23:32,606 [PID 6510] PERFORMANCE  Initialized and verified taint configuration: 0.000s
+2025-12-11 14:23:32,606 [PID 6510] INFO  Verifying model syntax...
+2025-12-11 14:23:32,606 [PID 6510] INFO  Finding taint models in `/home/alihassan-2/pyre-check-linux/pyre-check-2/taint`.
+2025-12-11 14:23:32,607 [PID 6510] INFO  Verified model syntax: 0.002s
+2025-12-11 14:23:32,607 [PID 6510] PERFORMANCE  Verified model syntax: 0.003s
+2025-12-11 14:23:32,607 [PID 6510] INFO  Parsing taint models modes...
+2025-12-11 14:23:32,607 [PID 6510] INFO  Finding taint models in `/home/alihassan-2/pyre-check-linux/pyre-check-2/taint`.
+2025-12-11 14:23:32,608 [PID 6510] INFO  Parsed taint models modes: 0.001s
+2025-12-11 14:23:32,608 [PID 6510] PERFORMANCE  Parsed taint models modes: 0.001s
+2025-12-11 14:23:32,608 [PID 6510] INFO  Building module tracker...
+2025-12-11 14:23:32,660 [PID 6510] PERFORMANCE  Module tracker built: 0.047s
+2025-12-11 14:23:32,661 [PID 6510] PERFORMANCE  Full environment built: 0.047s
+2025-12-11 14:23:32,661 [PID 6510] INFO  Starting type checking...
+2025-12-11 14:23:32,661 [PID 6510] INFO  Found 922 modules
+2025-12-11 14:23:32,661 [PID 6510] INFO  Collecting all definitions...
+2025-12-11 14:23:34,749 [PID 6510] PERFORMANCE  Collected definitions (defines: 20302): 2.091s
+2025-12-11 14:23:34,750 [PID 6510] INFO  Found 20302 functions
+2025-12-11 14:23:34,750 [PID 6510] INFO  Checking 20302 functions...
+2025-12-11 14:23:40,620 [PID 6510] INFO  Processed 2031 of 20302 functions
+2025-12-11 14:23:40,976 [PID 6510] INFO  Processed 4062 of 20302 functions
+2025-12-11 14:23:41,483 [PID 6510] INFO  Processed 6093 of 20302 functions
+2025-12-11 14:23:41,661 [PID 6510] INFO  Processed 8124 of 20302 functions
+2025-12-11 14:23:42,175 [PID 6510] INFO  Processed 10155 of 20302 functions
+2025-12-11 14:23:06,240 [PID 6510] INFO  Processed 12186 of 20302 functions
+2025-12-11 14:23:06,273 [PID 6510] INFO  Processed 14217 of 20302 functions
+2025-12-11 14:23:06,357 [PID 6510] INFO  Processed 16248 of 20302 functions
+2025-12-11 14:23:06,649 [PID 6510] INFO  Processed 18279 of 20302 functions
+2025-12-11 14:23:07,178 [PID 6510] INFO  Processed 20302 of 20302 functions
+2025-12-11 14:23:07,178 [PID 6510] PERFORMANCE  Check_TypeCheck: 14.954s
+2025-12-11 14:23:07,178 [PID 6510] MEMORY  Shared memory size post-typecheck (size: 19)
+2025-12-11 14:23:07,178 [PID 6510] INFO  Computing class hierarchy graph...
+2025-12-11 14:23:07,789 [PID 6510] INFO  Computed class hierarchy graph: 0.608s
+2025-12-11 14:23:07,791 [PID 6510] PERFORMANCE  Computed class hierarchy graph: 0.608s
+2025-12-11 14:23:07,791 [PID 6510] INFO  Computing class intervals...
+2025-12-11 14:23:07,812 [PID 6510] INFO  Computed class intervals: 0.022s
+2025-12-11 14:23:07,813 [PID 6510] PERFORMANCE  Computed class intervals: 0.023s
+2025-12-11 14:23:07,906 [PID 6510] INFO  Fetching initial callables to analyze...
+2025-12-11 14:23:08,755 [PID 6510] INFO  Fetched initial callables to analyze: 0.851s
+2025-12-11 14:23:08,755 [PID 6510] PERFORMANCE  Fetched initial callables to analyze (definitions: 54, internals: 14, stubs: 15779): 0.852s
+2025-12-11 14:23:08,756 [PID 6510] INFO  Building a map from callable names to definitions...
+2025-12-11 14:23:09,306 [PID 6510] INFO  Map from callable names to definitions built: 0.547s
+2025-12-11 14:23:09,306 [PID 6510] PERFORMANCE  Map from callable names to definitions built: 0.548s
+2025-12-11 14:23:09,306 [PID 6510] INFO  Parsing taint models...
+2025-12-11 14:23:09,524 [PID 6510] INFO  Finding taint models in `/home/alihassan-2/pyre-check-linux/pyre-check-2/taint`.
+2025-12-11 14:23:09,915 [PID 6510] ERROR Found 5 model verification errors!
+2025-12-11 14:23:09,916 [PID 6510] WARNING Hint: use --no-verify to silence these errors
+2025-12-11 14:30:04,274 [PID 6934] INFO No binary specified, looking for `pyre.bin` in PATH
+2025-12-11 14:30:04,276 [PID 6934] INFO Pyre binary is located at `/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/bin/pyre.bin`
+2025-12-11 14:30:04,277 [PID 6934] INFO Could not determine the number of Pyre workers from configuration. Auto-set the value to 5.
+2025-12-11 14:30:04,278 [PID 6934] INFO No typeshed specified, looking for it...
+2025-12-11 14:30:04,278 [PID 6934] INFO Found: `/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed`
+2025-12-11 14:30:04,281 [PID 6934] INFO Writing arguments into /tmp/pyre_arguments_1dl_c31d.json...
+2025-12-11 14:30:04,282 [PID 6934] DEBUG Arguments:
+{
+  "source_paths": {
+    "kind": "simple",
+    "paths": [
+      "/home/alihassan-2/pyre-check-linux/pyre-check-2/src"
+    ]
+  },
+  "search_paths": [
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stdlib",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/ExifRead",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/PyMySQL",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/PyYAML",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/aiofiles",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/chevron",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/colorama",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/ldap3",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/mysqlclient",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/paramiko",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/psycopg2",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/pycurl",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/python-dateutil",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/pytz",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/regex",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/requests",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/retry",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/tqdm",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/ujson"
+  ],
+  "excludes": [],
+  "checked_directory_allowlist": [
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/src"
+  ],
+  "checked_directory_blocklist": [
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv.*",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/.*site-packages.*"
+  ],
+  "extensions": [],
+  "log_path": "/home/alihassan-2/pyre-check-linux/pyre-check-2/.pyre",
+  "global_root": "/home/alihassan-2/pyre-check-linux/pyre-check-2",
+  "debug": false,
+  "python_version": {
+    "major": 3,
+    "minor": 12,
+    "micro": 3
+  },
+  "shared_memory": {},
+  "parallel": true,
+  "number_of_workers": 5,
+  "infer_self_tito": true,
+  "infer_argument_tito": false,
+  "no_verify": false,
+  "verify_dsl": false,
+  "verify_taint_config_only": false,
+  "strict": false,
+  "taint_model_paths": [
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/taint"
+  ],
+  "use_cache": false,
+  "build_cache_only": false,
+  "check_invariants": false,
+  "limit_entrypoints": false,
+  "compact_ocaml_heap": false,
+  "saved_state": {
+    "watchman_root": null,
+    "project_name": null,
+    "preset": null,
+    "cache_critical_files": []
+  },
+  "compute_coverage": false
+}
+2025-12-11 14:30:04,346 [PID 6934] PERFORMANCE  Initialized shared memory (heap size: 8589934592, dep table pow: 1, hash table pow: 26): 0.004s
+2025-12-11 14:30:04,346 [PID 6934] PERFORMANCE  Initialized multiprocessing workers (workers: 5): 0.004s
+2025-12-11 14:30:04,346 [PID 6934] INFO  Initializing and verifying taint configuration...
+2025-12-11 14:30:04,353 [PID 6934] ERROR Found 1 taint configuration error!
+2025-12-11 14:30:02,229 [PID 6978] INFO No binary specified, looking for `pyre.bin` in PATH
+2025-12-11 14:30:02,230 [PID 6978] INFO Pyre binary is located at `/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/bin/pyre.bin`
+2025-12-11 14:30:02,230 [PID 6978] INFO Could not determine the number of Pyre workers from configuration. Auto-set the value to 5.
+2025-12-11 14:30:02,230 [PID 6978] INFO No typeshed specified, looking for it...
+2025-12-11 14:30:02,230 [PID 6978] INFO Found: `/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed`
+2025-12-11 14:30:02,231 [PID 6978] INFO Writing arguments into /tmp/pyre_arguments_dvzgfkld.json...
+2025-12-11 14:30:02,231 [PID 6978] DEBUG Arguments:
+{
+  "source_paths": {
+    "kind": "simple",
+    "paths": [
+      "/home/alihassan-2/pyre-check-linux/pyre-check-2/src"
+    ]
+  },
+  "search_paths": [
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stdlib",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/ExifRead",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/PyMySQL",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/PyYAML",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/aiofiles",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/chevron",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/colorama",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/ldap3",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/mysqlclient",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/paramiko",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/psycopg2",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/pycurl",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/python-dateutil",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/pytz",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/regex",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/requests",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/retry",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/tqdm",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/ujson"
+  ],
+  "excludes": [],
+  "checked_directory_allowlist": [
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/src"
+  ],
+  "checked_directory_blocklist": [
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv.*",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/.*site-packages.*"
+  ],
+  "extensions": [],
+  "log_path": "/home/alihassan-2/pyre-check-linux/pyre-check-2/.pyre",
+  "global_root": "/home/alihassan-2/pyre-check-linux/pyre-check-2",
+  "debug": false,
+  "python_version": {
+    "major": 3,
+    "minor": 12,
+    "micro": 3
+  },
+  "shared_memory": {},
+  "parallel": true,
+  "number_of_workers": 5,
+  "infer_self_tito": true,
+  "infer_argument_tito": false,
+  "no_verify": false,
+  "verify_dsl": false,
+  "verify_taint_config_only": false,
+  "strict": false,
+  "taint_model_paths": [
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/taint"
+  ],
+  "use_cache": false,
+  "build_cache_only": false,
+  "check_invariants": false,
+  "limit_entrypoints": false,
+  "compact_ocaml_heap": false,
+  "saved_state": {
+    "watchman_root": null,
+    "project_name": null,
+    "preset": null,
+    "cache_critical_files": []
+  },
+  "compute_coverage": false
+}
+2025-12-11 14:30:02,276 [PID 6978] PERFORMANCE  Initialized shared memory (heap size: 8589934592, dep table pow: 1, hash table pow: 26): 0.002s
+2025-12-11 14:30:02,277 [PID 6978] PERFORMANCE  Initialized multiprocessing workers (workers: 5): 0.003s
+2025-12-11 14:30:02,277 [PID 6978] INFO  Initializing and verifying taint configuration...
+2025-12-11 14:30:02,277 [PID 6978] INFO  Initialized and verified taint configuration: 0.000s
+2025-12-11 14:30:02,277 [PID 6978] PERFORMANCE  Initialized and verified taint configuration: 0.000s
+2025-12-11 14:30:02,277 [PID 6978] INFO  Verifying model syntax...
+2025-12-11 14:30:02,278 [PID 6978] INFO  Finding taint models in `/home/alihassan-2/pyre-check-linux/pyre-check-2/taint`.
+2025-12-11 14:30:02,278 [PID 6978] INFO  Verified model syntax: 0.000s
+2025-12-11 14:30:02,278 [PID 6978] PERFORMANCE  Verified model syntax: 0.000s
+2025-12-11 14:30:02,278 [PID 6978] INFO  Parsing taint models modes...
+2025-12-11 14:30:02,278 [PID 6978] INFO  Finding taint models in `/home/alihassan-2/pyre-check-linux/pyre-check-2/taint`.
+2025-12-11 14:30:02,279 [PID 6978] INFO  Parsed taint models modes: 0.000s
+2025-12-11 14:30:02,279 [PID 6978] PERFORMANCE  Parsed taint models modes: 0.000s
+2025-12-11 14:30:02,279 [PID 6978] INFO  Building module tracker...
+2025-12-11 14:30:02,321 [PID 6978] PERFORMANCE  Module tracker built: 0.041s
+2025-12-11 14:30:02,321 [PID 6978] PERFORMANCE  Full environment built: 0.041s
+2025-12-11 14:30:02,321 [PID 6978] INFO  Starting type checking...
+2025-12-11 14:30:02,321 [PID 6978] INFO  Found 922 modules
+2025-12-11 14:30:02,322 [PID 6978] INFO  Collecting all definitions...
+2025-12-11 14:30:03,941 [PID 6978] PERFORMANCE  Collected definitions (defines: 20302): 1.620s
+2025-12-11 14:30:03,941 [PID 6978] INFO  Found 20302 functions
+2025-12-11 14:30:03,942 [PID 6978] INFO  Checking 20302 functions...
+2025-12-11 14:30:08,419 [PID 6978] INFO  Processed 2031 of 20302 functions
+2025-12-11 14:30:08,473 [PID 6978] INFO  Processed 4062 of 20302 functions
+2025-12-11 14:30:08,526 [PID 6978] INFO  Processed 6093 of 20302 functions
+2025-12-11 14:30:08,924 [PID 6978] INFO  Processed 8124 of 20302 functions
+2025-12-11 14:30:09,134 [PID 6978] INFO  Processed 10155 of 20302 functions
+2025-12-11 14:30:13,216 [PID 6978] INFO  Processed 12186 of 20302 functions
+2025-12-11 14:30:13,217 [PID 6978] INFO  Processed 14217 of 20302 functions
+2025-12-11 14:30:13,280 [PID 6978] INFO  Processed 16248 of 20302 functions
+2025-12-11 14:30:13,653 [PID 6978] INFO  Processed 18279 of 20302 functions
+2025-12-11 14:30:13,654 [PID 6978] INFO  Processed 20302 of 20302 functions
+2025-12-11 14:30:13,654 [PID 6978] PERFORMANCE  Check_TypeCheck: 9.705s
+2025-12-11 14:30:13,654 [PID 6978] MEMORY  Shared memory size post-typecheck (size: 19)
+2025-12-11 14:30:13,654 [PID 6978] INFO  Computing class hierarchy graph...
+2025-12-11 14:30:14,198 [PID 6978] INFO  Computed class hierarchy graph: 0.547s
+2025-12-11 14:30:14,199 [PID 6978] PERFORMANCE  Computed class hierarchy graph: 0.547s
+2025-12-11 14:30:14,199 [PID 6978] INFO  Computing class intervals...
+2025-12-11 14:30:14,220 [PID 6978] INFO  Computed class intervals: 0.020s
+2025-12-11 14:30:14,221 [PID 6978] PERFORMANCE  Computed class intervals: 0.020s
+2025-12-11 14:30:14,296 [PID 6978] INFO  Fetching initial callables to analyze...
+2025-12-11 14:30:14,965 [PID 6978] INFO  Fetched initial callables to analyze: 0.674s
+2025-12-11 14:30:14,965 [PID 6978] PERFORMANCE  Fetched initial callables to analyze (definitions: 54, internals: 14, stubs: 15779): 0.674s
+2025-12-11 14:30:14,966 [PID 6978] INFO  Building a map from callable names to definitions...
+2025-12-11 14:30:15,461 [PID 6978] INFO  Map from callable names to definitions built: 0.496s
+2025-12-11 14:30:15,462 [PID 6978] PERFORMANCE  Map from callable names to definitions built: 0.496s
+2025-12-11 14:30:15,462 [PID 6978] INFO  Parsing taint models...
+2025-12-11 14:30:15,627 [PID 6978] INFO  Finding taint models in `/home/alihassan-2/pyre-check-linux/pyre-check-2/taint`.
+2025-12-11 14:30:15,807 [PID 6978] ERROR Found 4 model verification errors!
+2025-12-11 14:30:15,808 [PID 6978] WARNING Hint: use --no-verify to silence these errors
+2025-12-11 14:31:59,533 [PID 7086] INFO No binary specified, looking for `pyre.bin` in PATH
+2025-12-11 14:31:59,534 [PID 7086] INFO Pyre binary is located at `/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/bin/pyre.bin`
+2025-12-11 14:31:59,534 [PID 7086] INFO Could not determine the number of Pyre workers from configuration. Auto-set the value to 5.
+2025-12-11 14:31:59,535 [PID 7086] INFO No typeshed specified, looking for it...
+2025-12-11 14:31:59,535 [PID 7086] INFO Found: `/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed`
+2025-12-11 14:31:59,536 [PID 7086] INFO Writing arguments into /tmp/pyre_arguments_4qkzegum.json...
+2025-12-11 14:31:59,536 [PID 7086] DEBUG Arguments:
+{
+  "source_paths": {
+    "kind": "simple",
+    "paths": [
+      "/home/alihassan-2/pyre-check-linux/pyre-check-2/src"
+    ]
+  },
+  "search_paths": [
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stdlib",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/ExifRead",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/PyMySQL",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/PyYAML",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/aiofiles",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/chevron",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/colorama",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/ldap3",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/mysqlclient",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/paramiko",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/psycopg2",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/pycurl",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/python-dateutil",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/pytz",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/regex",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/requests",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/retry",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/tqdm",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/ujson"
+  ],
+  "excludes": [],
+  "checked_directory_allowlist": [
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/src"
+  ],
+  "checked_directory_blocklist": [
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv.*",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/.*site-packages.*"
+  ],
+  "extensions": [],
+  "log_path": "/home/alihassan-2/pyre-check-linux/pyre-check-2/.pyre",
+  "global_root": "/home/alihassan-2/pyre-check-linux/pyre-check-2",
+  "debug": false,
+  "python_version": {
+    "major": 3,
+    "minor": 12,
+    "micro": 3
+  },
+  "shared_memory": {},
+  "parallel": true,
+  "number_of_workers": 5,
+  "infer_self_tito": true,
+  "infer_argument_tito": false,
+  "no_verify": false,
+  "verify_dsl": false,
+  "verify_taint_config_only": false,
+  "strict": false,
+  "taint_model_paths": [
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/taint"
+  ],
+  "use_cache": false,
+  "build_cache_only": false,
+  "check_invariants": false,
+  "limit_entrypoints": false,
+  "compact_ocaml_heap": false,
+  "saved_state": {
+    "watchman_root": null,
+    "project_name": null,
+    "preset": null,
+    "cache_critical_files": []
+  },
+  "compute_coverage": false
+}
+2025-12-11 14:31:59,579 [PID 7086] PERFORMANCE  Initialized shared memory (heap size: 8589934592, dep table pow: 1, hash table pow: 26): 0.002s
+2025-12-11 14:31:59,579 [PID 7086] PERFORMANCE  Initialized multiprocessing workers (workers: 5): 0.004s
+2025-12-11 14:31:59,579 [PID 7086] INFO  Initializing and verifying taint configuration...
+2025-12-11 14:31:59,580 [PID 7086] INFO  Initialized and verified taint configuration: 0.000s
+2025-12-11 14:31:59,580 [PID 7086] PERFORMANCE  Initialized and verified taint configuration: 0.000s
+2025-12-11 14:31:59,580 [PID 7086] INFO  Verifying model syntax...
+2025-12-11 14:31:59,580 [PID 7086] INFO  Finding taint models in `/home/alihassan-2/pyre-check-linux/pyre-check-2/taint`.
+2025-12-11 14:31:59,580 [PID 7086] INFO  Verified model syntax: 0.001s
+2025-12-11 14:31:59,580 [PID 7086] PERFORMANCE  Verified model syntax: 0.001s
+2025-12-11 14:31:59,581 [PID 7086] INFO  Parsing taint models modes...
+2025-12-11 14:31:59,581 [PID 7086] INFO  Finding taint models in `/home/alihassan-2/pyre-check-linux/pyre-check-2/taint`.
+2025-12-11 14:31:59,581 [PID 7086] INFO  Parsed taint models modes: 0.000s
+2025-12-11 14:31:59,581 [PID 7086] PERFORMANCE  Parsed taint models modes: 0.000s
+2025-12-11 14:31:59,581 [PID 7086] INFO  Building module tracker...
+2025-12-11 14:31:59,612 [PID 7086] PERFORMANCE  Module tracker built: 0.029s
+2025-12-11 14:31:59,613 [PID 7086] PERFORMANCE  Full environment built: 0.029s
+2025-12-11 14:31:59,613 [PID 7086] INFO  Starting type checking...
+2025-12-11 14:31:59,613 [PID 7086] INFO  Found 922 modules
+2025-12-11 14:31:59,613 [PID 7086] INFO  Collecting all definitions...
+2025-12-11 14:32:01,073 [PID 7086] PERFORMANCE  Collected definitions (defines: 20302): 1.455s
+2025-12-11 14:32:01,074 [PID 7086] INFO  Found 20302 functions
+2025-12-11 14:32:01,074 [PID 7086] INFO  Checking 20302 functions...
+2025-12-11 14:32:05,656 [PID 7086] INFO  Processed 2031 of 20302 functions
+2025-12-11 14:32:05,731 [PID 7086] INFO  Processed 4062 of 20302 functions
+2025-12-11 14:32:05,795 [PID 7086] INFO  Processed 6093 of 20302 functions
+2025-12-11 14:32:06,193 [PID 7086] INFO  Processed 8124 of 20302 functions
+2025-12-11 14:32:06,371 [PID 7086] INFO  Processed 10155 of 20302 functions
+2025-12-11 14:32:09,948 [PID 7086] INFO  Processed 12186 of 20302 functions
+2025-12-11 14:32:09,960 [PID 7086] INFO  Processed 14217 of 20302 functions
+2025-12-11 14:32:10,003 [PID 7086] INFO  Processed 16248 of 20302 functions
+2025-12-11 14:32:10,304 [PID 7086] INFO  Processed 18279 of 20302 functions
+2025-12-11 14:32:10,357 [PID 7086] INFO  Processed 20302 of 20302 functions
+2025-12-11 14:32:10,357 [PID 7086] PERFORMANCE  Check_TypeCheck: 9.287s
+2025-12-11 14:32:10,358 [PID 7086] MEMORY  Shared memory size post-typecheck (size: 19)
+2025-12-11 14:32:10,358 [PID 7086] INFO  Computing class hierarchy graph...
+2025-12-11 14:32:10,838 [PID 7086] INFO  Computed class hierarchy graph: 0.478s
+2025-12-11 14:32:10,839 [PID 7086] PERFORMANCE  Computed class hierarchy graph: 0.478s
+2025-12-11 14:32:10,839 [PID 7086] INFO  Computing class intervals...
+2025-12-11 14:32:10,849 [PID 7086] INFO  Computed class intervals: 0.014s
+2025-12-11 14:32:10,850 [PID 7086] PERFORMANCE  Computed class intervals: 0.014s
+2025-12-11 14:32:10,901 [PID 7086] INFO  Fetching initial callables to analyze...
+2025-12-11 14:32:11,560 [PID 7086] INFO  Fetched initial callables to analyze: 0.655s
+2025-12-11 14:32:11,561 [PID 7086] PERFORMANCE  Fetched initial callables to analyze (definitions: 54, internals: 14, stubs: 15779): 0.656s
+2025-12-11 14:32:11,561 [PID 7086] INFO  Building a map from callable names to definitions...
+2025-12-11 14:32:12,004 [PID 7086] INFO  Map from callable names to definitions built: 0.442s
+2025-12-11 14:32:12,005 [PID 7086] PERFORMANCE  Map from callable names to definitions built: 0.443s
+2025-12-11 14:32:12,005 [PID 7086] INFO  Parsing taint models...
+2025-12-11 14:32:12,159 [PID 7086] INFO  Finding taint models in `/home/alihassan-2/pyre-check-linux/pyre-check-2/taint`.
+2025-12-11 14:32:12,335 [PID 7086] ERROR Found 8 model verification errors!
+2025-12-11 14:32:12,335 [PID 7086] WARNING Hint: use --no-verify to silence these errors
+2025-12-11 14:32:10,037 [PID 7164] INFO No binary specified, looking for `pyre.bin` in PATH
+2025-12-11 14:32:10,038 [PID 7164] INFO Pyre binary is located at `/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/bin/pyre.bin`
+2025-12-11 14:32:10,039 [PID 7164] INFO Could not determine the number of Pyre workers from configuration. Auto-set the value to 5.
+2025-12-11 14:32:10,040 [PID 7164] INFO No typeshed specified, looking for it...
+2025-12-11 14:32:10,040 [PID 7164] INFO Found: `/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed`
+2025-12-11 14:32:10,041 [PID 7164] INFO Writing arguments into /tmp/pyre_arguments_k0l63mg5.json...
+2025-12-11 14:32:10,042 [PID 7164] DEBUG Arguments:
+{
+  "source_paths": {
+    "kind": "simple",
+    "paths": [
+      "/home/alihassan-2/pyre-check-linux/pyre-check-2/src"
+    ]
+  },
+  "search_paths": [
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stdlib",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/ExifRead",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/PyMySQL",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/PyYAML",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/aiofiles",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/chevron",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/colorama",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/ldap3",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/mysqlclient",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/paramiko",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/psycopg2",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/pycurl",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/python-dateutil",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/pytz",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/regex",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/requests",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/retry",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/tqdm",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/ujson"
+  ],
+  "excludes": [],
+  "checked_directory_allowlist": [
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/src"
+  ],
+  "checked_directory_blocklist": [
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv.*",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/.*site-packages.*"
+  ],
+  "extensions": [],
+  "log_path": "/home/alihassan-2/pyre-check-linux/pyre-check-2/.pyre",
+  "global_root": "/home/alihassan-2/pyre-check-linux/pyre-check-2",
+  "debug": false,
+  "python_version": {
+    "major": 3,
+    "minor": 12,
+    "micro": 3
+  },
+  "shared_memory": {},
+  "parallel": true,
+  "number_of_workers": 5,
+  "infer_self_tito": true,
+  "infer_argument_tito": false,
+  "no_verify": false,
+  "verify_dsl": false,
+  "verify_taint_config_only": false,
+  "strict": false,
+  "taint_model_paths": [
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/taint"
+  ],
+  "use_cache": false,
+  "build_cache_only": false,
+  "check_invariants": false,
+  "limit_entrypoints": false,
+  "compact_ocaml_heap": false,
+  "saved_state": {
+    "watchman_root": null,
+    "project_name": null,
+    "preset": null,
+    "cache_critical_files": []
+  },
+  "compute_coverage": false
+}
+2025-12-11 14:32:10,084 [PID 7164] PERFORMANCE  Initialized shared memory (heap size: 8589934592, dep table pow: 1, hash table pow: 26): 0.004s
+2025-12-11 14:32:10,095 [PID 7164] PERFORMANCE  Initialized multiprocessing workers (workers: 5): 0.003s
+2025-12-11 14:32:10,095 [PID 7164] INFO  Initializing and verifying taint configuration...
+2025-12-11 14:32:10,096 [PID 7164] INFO  Initialized and verified taint configuration: 0.000s
+2025-12-11 14:32:10,096 [PID 7164] PERFORMANCE  Initialized and verified taint configuration: 0.000s
+2025-12-11 14:32:10,096 [PID 7164] INFO  Verifying model syntax...
+2025-12-11 14:32:10,096 [PID 7164] INFO  Finding taint models in `/home/alihassan-2/pyre-check-linux/pyre-check-2/taint`.
+2025-12-11 14:32:10,096 [PID 7164] INFO  Verified model syntax: 0.000s
+2025-12-11 14:32:10,097 [PID 7164] PERFORMANCE  Verified model syntax: 0.000s
+2025-12-11 14:32:10,097 [PID 7164] INFO  Parsing taint models modes...
+2025-12-11 14:32:10,097 [PID 7164] INFO  Finding taint models in `/home/alihassan-2/pyre-check-linux/pyre-check-2/taint`.
+2025-12-11 14:32:10,097 [PID 7164] INFO  Parsed taint models modes: 0.000s
+2025-12-11 14:32:10,097 [PID 7164] PERFORMANCE  Parsed taint models modes: 0.000s
+2025-12-11 14:32:10,097 [PID 7164] INFO  Building module tracker...
+2025-12-11 14:32:10,128 [PID 7164] PERFORMANCE  Module tracker built: 0.031s
+2025-12-11 14:32:10,129 [PID 7164] PERFORMANCE  Full environment built: 0.031s
+2025-12-11 14:32:10,129 [PID 7164] INFO  Starting type checking...
+2025-12-11 14:32:10,129 [PID 7164] INFO  Found 922 modules
+2025-12-11 14:32:10,129 [PID 7164] INFO  Collecting all definitions...
+2025-12-11 14:32:11,695 [PID 7164] PERFORMANCE  Collected definitions (defines: 20302): 1.569s
+2025-12-11 14:32:11,696 [PID 7164] INFO  Found 20302 functions
+2025-12-11 14:32:11,696 [PID 7164] INFO  Checking 20302 functions...
+2025-12-11 14:32:16,035 [PID 7164] INFO  Processed 2031 of 20302 functions
+2025-12-11 14:32:16,150 [PID 7164] INFO  Processed 4062 of 20302 functions
+2025-12-11 14:32:16,182 [PID 7164] INFO  Processed 6093 of 20302 functions
+2025-12-11 14:32:16,606 [PID 7164] INFO  Processed 8124 of 20302 functions
+2025-12-11 14:32:16,774 [PID 7164] INFO  Processed 10155 of 20302 functions
+2025-12-11 14:32:20,452 [PID 7164] INFO  Processed 12186 of 20302 functions
+2025-12-11 14:32:20,474 [PID 7164] INFO  Processed 14217 of 20302 functions
+2025-12-11 14:32:20,578 [PID 7164] INFO  Processed 16248 of 20302 functions
+2025-12-11 14:32:20,702 [PID 7164] INFO  Processed 18279 of 20302 functions
+2025-12-11 14:32:20,806 [PID 7164] INFO  Processed 20302 of 20302 functions
+2025-12-11 14:32:20,806 [PID 7164] PERFORMANCE  Check_TypeCheck: 9.110s
+2025-12-11 14:32:20,807 [PID 7164] MEMORY  Shared memory size post-typecheck (size: 19)
+2025-12-11 14:32:20,807 [PID 7164] INFO  Computing class hierarchy graph...
+2025-12-11 14:33:03,777 [PID 7164] INFO  Computed class hierarchy graph: 0.448s
+2025-12-11 14:33:03,778 [PID 7164] PERFORMANCE  Computed class hierarchy graph: 0.448s
+2025-12-11 14:33:03,778 [PID 7164] INFO  Computing class intervals...
+2025-12-11 14:33:03,799 [PID 7164] INFO  Computed class intervals: 0.017s
+2025-12-11 14:33:03,799 [PID 7164] PERFORMANCE  Computed class intervals: 0.017s
+2025-12-11 14:33:03,851 [PID 7164] INFO  Fetching initial callables to analyze...
+2025-12-11 14:32:21,962 [PID 7164] INFO  Fetched initial callables to analyze: 0.633s
+2025-12-11 14:32:21,963 [PID 7164] PERFORMANCE  Fetched initial callables to analyze (definitions: 54, internals: 14, stubs: 15779): 0.633s
+2025-12-11 14:32:21,963 [PID 7164] INFO  Building a map from callable names to definitions...
+2025-12-11 14:32:22,409 [PID 7164] INFO  Map from callable names to definitions built: 0.441s
+2025-12-11 14:32:22,409 [PID 7164] PERFORMANCE  Map from callable names to definitions built: 0.442s
+2025-12-11 14:32:22,410 [PID 7164] INFO  Parsing taint models...
+2025-12-11 14:32:22,543 [PID 7164] INFO  Finding taint models in `/home/alihassan-2/pyre-check-linux/pyre-check-2/taint`.
+2025-12-11 14:32:22,711 [PID 7164] ERROR Found 4 model verification errors!
+2025-12-11 14:32:22,712 [PID 7164] WARNING Hint: use --no-verify to silence these errors
+2025-12-11 14:33:19,293 [PID 7292] INFO No binary specified, looking for `pyre.bin` in PATH
+2025-12-11 14:33:19,294 [PID 7292] INFO Pyre binary is located at `/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/bin/pyre.bin`
+2025-12-11 14:33:19,294 [PID 7292] INFO Could not determine the number of Pyre workers from configuration. Auto-set the value to 5.
+2025-12-11 14:33:19,294 [PID 7292] INFO No typeshed specified, looking for it...
+2025-12-11 14:33:19,295 [PID 7292] INFO Found: `/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed`
+2025-12-11 14:33:19,295 [PID 7292] INFO Writing arguments into /tmp/pyre_arguments_6o72ovk0.json...
+2025-12-11 14:33:19,296 [PID 7292] DEBUG Arguments:
+{
+  "source_paths": {
+    "kind": "simple",
+    "paths": [
+      "/home/alihassan-2/pyre-check-linux/pyre-check-2/src"
+    ]
+  },
+  "search_paths": [
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stdlib",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/ExifRead",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/PyMySQL",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/PyYAML",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/aiofiles",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/chevron",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/colorama",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/ldap3",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/mysqlclient",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/paramiko",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/psycopg2",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/pycurl",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/python-dateutil",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/pytz",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/regex",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/requests",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/retry",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/tqdm",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/ujson"
+  ],
+  "excludes": [],
+  "checked_directory_allowlist": [
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/src"
+  ],
+  "checked_directory_blocklist": [
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv.*",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/.*site-packages.*"
+  ],
+  "extensions": [],
+  "log_path": "/home/alihassan-2/pyre-check-linux/pyre-check-2/.pyre",
+  "global_root": "/home/alihassan-2/pyre-check-linux/pyre-check-2",
+  "debug": false,
+  "python_version": {
+    "major": 3,
+    "minor": 12,
+    "micro": 3
+  },
+  "shared_memory": {},
+  "parallel": true,
+  "number_of_workers": 5,
+  "infer_self_tito": true,
+  "infer_argument_tito": false,
+  "no_verify": false,
+  "verify_dsl": false,
+  "verify_taint_config_only": false,
+  "strict": false,
+  "taint_model_paths": [
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/taint"
+  ],
+  "use_cache": false,
+  "build_cache_only": false,
+  "check_invariants": false,
+  "limit_entrypoints": false,
+  "compact_ocaml_heap": false,
+  "saved_state": {
+    "watchman_root": null,
+    "project_name": null,
+    "preset": null,
+    "cache_critical_files": []
+  },
+  "compute_coverage": false
+}
+2025-12-11 14:33:19,338 [PID 7292] PERFORMANCE  Initialized shared memory (heap size: 8589934592, dep table pow: 1, hash table pow: 26): 0.002s
+2025-12-11 14:33:19,338 [PID 7292] PERFORMANCE  Initialized multiprocessing workers (workers: 5): 0.002s
+2025-12-11 14:33:19,339 [PID 7292] INFO  Initializing and verifying taint configuration...
+2025-12-11 14:33:19,339 [PID 7292] INFO  Initialized and verified taint configuration: 0.000s
+2025-12-11 14:33:19,339 [PID 7292] PERFORMANCE  Initialized and verified taint configuration: 0.000s
+2025-12-11 14:33:19,339 [PID 7292] INFO  Verifying model syntax...
+2025-12-11 14:33:19,339 [PID 7292] INFO  Finding taint models in `/home/alihassan-2/pyre-check-linux/pyre-check-2/taint`.
+2025-12-11 14:33:19,339 [PID 7292] INFO  Verified model syntax: 0.000s
+2025-12-11 14:33:19,339 [PID 7292] PERFORMANCE  Verified model syntax: 0.000s
+2025-12-11 14:33:19,340 [PID 7292] INFO  Parsing taint models modes...
+2025-12-11 14:33:19,340 [PID 7292] INFO  Finding taint models in `/home/alihassan-2/pyre-check-linux/pyre-check-2/taint`.
+2025-12-11 14:33:19,340 [PID 7292] INFO  Parsed taint models modes: 0.000s
+2025-12-11 14:33:19,340 [PID 7292] PERFORMANCE  Parsed taint models modes: 0.000s
+2025-12-11 14:33:19,340 [PID 7292] INFO  Building module tracker...
+2025-12-11 14:33:19,381 [PID 7292] PERFORMANCE  Module tracker built: 0.037s
+2025-12-11 14:33:19,382 [PID 7292] PERFORMANCE  Full environment built: 0.037s
+2025-12-11 14:33:19,382 [PID 7292] INFO  Starting type checking...
+2025-12-11 14:33:19,382 [PID 7292] INFO  Found 922 modules
+2025-12-11 14:33:19,382 [PID 7292] INFO  Collecting all definitions...
+2025-12-11 14:33:20,863 [PID 7292] PERFORMANCE  Collected definitions (defines: 20302): 1.483s
+2025-12-11 14:33:20,863 [PID 7292] INFO  Found 20302 functions
+2025-12-11 14:33:20,864 [PID 7292] INFO  Checking 20302 functions...
+2025-12-11 14:33:27,075 [PID 7292] INFO  Processed 2031 of 20302 functions
+2025-12-11 14:33:27,597 [PID 7292] INFO  Processed 4062 of 20302 functions
+2025-12-11 14:33:27,683 [PID 7292] INFO  Processed 6093 of 20302 functions
+2025-12-11 14:33:27,936 [PID 7292] INFO  Processed 8124 of 20302 functions
+2025-12-11 14:33:28,085 [PID 7292] INFO  Processed 10155 of 20302 functions
+2025-12-11 14:33:32,161 [PID 7292] INFO  Processed 12186 of 20302 functions
+2025-12-11 14:33:32,580 [PID 7292] INFO  Processed 14217 of 20302 functions
+2025-12-11 14:33:32,779 [PID 7292] INFO  Processed 16248 of 20302 functions
+2025-12-11 14:33:33,059 [PID 7292] INFO  Processed 18279 of 20302 functions
+2025-12-11 14:33:33,184 [PID 7292] INFO  Processed 20302 of 20302 functions
+2025-12-11 14:33:33,185 [PID 7292] PERFORMANCE  Check_TypeCheck: 12.318s
+2025-12-11 14:33:33,185 [PID 7292] MEMORY  Shared memory size post-typecheck (size: 19)
+2025-12-11 14:33:33,185 [PID 7292] INFO  Computing class hierarchy graph...
+2025-12-11 14:33:33,806 [PID 7292] INFO  Computed class hierarchy graph: 0.617s
+2025-12-11 14:33:33,806 [PID 7292] PERFORMANCE  Computed class hierarchy graph: 0.617s
+2025-12-11 14:33:33,806 [PID 7292] INFO  Computing class intervals...
+2025-12-11 14:33:33,828 [PID 7292] INFO  Computed class intervals: 0.022s
+2025-12-11 14:33:33,828 [PID 7292] PERFORMANCE  Computed class intervals: 0.022s
+2025-12-11 14:33:33,891 [PID 7292] INFO  Fetching initial callables to analyze...
+2025-12-11 14:33:34,634 [PID 7292] INFO  Fetched initial callables to analyze: 0.748s
+2025-12-11 14:33:34,635 [PID 7292] PERFORMANCE  Fetched initial callables to analyze (definitions: 54, internals: 14, stubs: 15779): 0.748s
+2025-12-11 14:33:34,635 [PID 7292] INFO  Building a map from callable names to definitions...
+2025-12-11 14:33:35,247 [PID 7292] INFO  Map from callable names to definitions built: 0.605s
+2025-12-11 14:33:35,248 [PID 7292] PERFORMANCE  Map from callable names to definitions built: 0.605s
+2025-12-11 14:33:35,248 [PID 7292] INFO  Parsing taint models...
+2025-12-11 14:33:35,434 [PID 7292] INFO  Finding taint models in `/home/alihassan-2/pyre-check-linux/pyre-check-2/taint`.
+2025-12-11 14:33:35,627 [PID 7292] ERROR Found 4 model verification errors!
+2025-12-11 14:33:35,628 [PID 7292] WARNING Hint: use --no-verify to silence these errors
+2025-12-11 14:37:21,332 [PID 7766] INFO No binary specified, looking for `pyre.bin` in PATH
+2025-12-11 14:37:21,332 [PID 7766] INFO Pyre binary is located at `/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/bin/pyre.bin`
+2025-12-11 14:37:21,333 [PID 7766] INFO Could not determine the number of Pyre workers from configuration. Auto-set the value to 5.
+2025-12-11 14:37:21,333 [PID 7766] INFO No typeshed specified, looking for it...
+2025-12-11 14:37:21,333 [PID 7766] INFO Found: `/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed`
+2025-12-11 14:37:21,334 [PID 7766] INFO Writing arguments into /tmp/pyre_arguments_2drxiadc.json...
+2025-12-11 14:37:21,335 [PID 7766] DEBUG Arguments:
+{
+  "source_paths": {
+    "kind": "simple",
+    "paths": [
+      "/home/alihassan-2/pyre-check-linux/pyre-check-2/src"
+    ]
+  },
+  "search_paths": [
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stdlib",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/ExifRead",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/PyMySQL",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/PyYAML",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/aiofiles",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/chevron",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/colorama",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/ldap3",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/mysqlclient",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/paramiko",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/psycopg2",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/pycurl",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/python-dateutil",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/pytz",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/regex",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/requests",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/retry",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/tqdm",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/ujson"
+  ],
+  "excludes": [],
+  "checked_directory_allowlist": [
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/src"
+  ],
+  "checked_directory_blocklist": [
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv.*",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/.*site-packages.*"
+  ],
+  "extensions": [],
+  "log_path": "/home/alihassan-2/pyre-check-linux/pyre-check-2/.pyre",
+  "global_root": "/home/alihassan-2/pyre-check-linux/pyre-check-2",
+  "debug": false,
+  "python_version": {
+    "major": 3,
+    "minor": 12,
+    "micro": 3
+  },
+  "shared_memory": {},
+  "parallel": true,
+  "number_of_workers": 5,
+  "infer_self_tito": true,
+  "infer_argument_tito": false,
+  "no_verify": false,
+  "verify_dsl": false,
+  "verify_taint_config_only": false,
+  "strict": false,
+  "taint_model_paths": [
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/taint"
+  ],
+  "use_cache": false,
+  "build_cache_only": false,
+  "check_invariants": false,
+  "limit_entrypoints": false,
+  "compact_ocaml_heap": false,
+  "saved_state": {
+    "watchman_root": null,
+    "project_name": null,
+    "preset": null,
+    "cache_critical_files": []
+  },
+  "compute_coverage": false
+}
+2025-12-11 14:37:21,381 [PID 7766] PERFORMANCE  Initialized shared memory (heap size: 8589934592, dep table pow: 1, hash table pow: 26): 0.001s
+2025-12-11 14:37:21,381 [PID 7766] PERFORMANCE  Initialized multiprocessing workers (workers: 5): 0.003s
+2025-12-11 14:37:21,381 [PID 7766] INFO  Initializing and verifying taint configuration...
+2025-12-11 14:37:21,388 [PID 7766] ERROR Found 1 taint configuration error!
+2025-12-11 14:40:51,360 [PID 9066] INFO No binary specified, looking for `pyre.bin` in PATH
+2025-12-11 14:40:51,360 [PID 9066] INFO Pyre binary is located at `/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/bin/pyre.bin`
+2025-12-11 14:40:51,361 [PID 9066] INFO Could not determine the number of Pyre workers from configuration. Auto-set the value to 5.
+2025-12-11 14:40:51,361 [PID 9066] INFO No typeshed specified, looking for it...
+2025-12-11 14:40:51,362 [PID 9066] INFO Found: `/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed`
+2025-12-11 14:40:51,363 [PID 9066] INFO Writing arguments into /tmp/pyre_arguments_vx8vp8px.json...
+2025-12-11 14:40:51,363 [PID 9066] DEBUG Arguments:
+{
+  "source_paths": {
+    "kind": "simple",
+    "paths": [
+      "/home/alihassan-2/pyre-check-linux/pyre-check-2/src"
+    ]
+  },
+  "search_paths": [
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stdlib",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/ExifRead",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/PyMySQL",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/PyYAML",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/aiofiles",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/chevron",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/colorama",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/ldap3",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/mysqlclient",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/paramiko",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/psycopg2",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/pycurl",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/python-dateutil",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/pytz",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/regex",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/requests",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/retry",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/tqdm",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/ujson"
+  ],
+  "excludes": [],
+  "checked_directory_allowlist": [
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/src"
+  ],
+  "checked_directory_blocklist": [
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv.*",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/.*site-packages.*"
+  ],
+  "extensions": [],
+  "log_path": "/home/alihassan-2/pyre-check-linux/pyre-check-2/.pyre",
+  "global_root": "/home/alihassan-2/pyre-check-linux/pyre-check-2",
+  "debug": false,
+  "python_version": {
+    "major": 3,
+    "minor": 12,
+    "micro": 3
+  },
+  "shared_memory": {},
+  "parallel": true,
+  "number_of_workers": 5,
+  "infer_self_tito": true,
+  "infer_argument_tito": false,
+  "no_verify": false,
+  "verify_dsl": false,
+  "verify_taint_config_only": false,
+  "strict": false,
+  "taint_model_paths": [
+    "taint"
+  ],
+  "use_cache": false,
+  "build_cache_only": false,
+  "check_invariants": false,
+  "limit_entrypoints": false,
+  "compact_ocaml_heap": false,
+  "saved_state": {
+    "watchman_root": null,
+    "project_name": null,
+    "preset": null,
+    "cache_critical_files": []
+  },
+  "compute_coverage": false
+}
+2025-12-11 14:40:51,407 [PID 9066] PERFORMANCE  Initialized shared memory (heap size: 8589934592, dep table pow: 1, hash table pow: 26): 0.002s
+2025-12-11 14:40:51,418 [PID 9066] PERFORMANCE  Initialized multiprocessing workers (workers: 5): 0.004s
+2025-12-11 14:40:51,418 [PID 9066] INFO  Initializing and verifying taint configuration...
+2025-12-11 14:40:51,419 [PID 9066] INFO  Initialized and verified taint configuration: 0.000s
+2025-12-11 14:40:51,419 [PID 9066] PERFORMANCE  Initialized and verified taint configuration: 0.000s
+2025-12-11 14:40:51,419 [PID 9066] INFO  Verifying model syntax...
+2025-12-11 14:40:51,419 [PID 9066] INFO  Finding taint models in `taint`.
+2025-12-11 14:40:51,419 [PID 9066] INFO  Verified model syntax: 0.000s
+2025-12-11 14:40:51,420 [PID 9066] PERFORMANCE  Verified model syntax: 0.000s
+2025-12-11 14:40:51,420 [PID 9066] INFO  Parsing taint models modes...
+2025-12-11 14:40:51,420 [PID 9066] INFO  Finding taint models in `taint`.
+2025-12-11 14:40:51,420 [PID 9066] INFO  Parsed taint models modes: 0.000s
+2025-12-11 14:40:51,420 [PID 9066] PERFORMANCE  Parsed taint models modes: 0.000s
+2025-12-11 14:40:51,421 [PID 9066] INFO  Building module tracker...
+2025-12-11 14:40:51,462 [PID 9066] PERFORMANCE  Module tracker built: 0.045s
+2025-12-11 14:40:51,462 [PID 9066] PERFORMANCE  Full environment built: 0.046s
+2025-12-11 14:40:51,463 [PID 9066] INFO  Starting type checking...
+2025-12-11 14:40:51,463 [PID 9066] INFO  Found 922 modules
+2025-12-11 14:40:51,463 [PID 9066] INFO  Collecting all definitions...
+2025-12-11 14:40:53,027 [PID 9066] PERFORMANCE  Collected definitions (defines: 20302): 1.559s
+2025-12-11 14:40:53,028 [PID 9066] INFO  Found 20302 functions
+2025-12-11 14:40:53,028 [PID 9066] INFO  Checking 20302 functions...
+2025-12-11 14:40:58,434 [PID 9066] INFO  Processed 2031 of 20302 functions
+2025-12-11 14:40:58,455 [PID 9066] INFO  Processed 4062 of 20302 functions
+2025-12-11 14:40:58,904 [PID 9066] INFO  Processed 6093 of 20302 functions
+2025-12-11 14:40:59,091 [PID 9066] INFO  Processed 8124 of 20302 functions
+2025-12-11 14:40:59,509 [PID 9066] INFO  Processed 10155 of 20302 functions
+2025-12-11 14:41:04,290 [PID 9066] INFO  Processed 12186 of 20302 functions
+2025-12-11 14:41:04,342 [PID 9066] INFO  Processed 14217 of 20302 functions
+2025-12-11 14:41:04,343 [PID 9066] INFO  Processed 16248 of 20302 functions
+2025-12-11 14:41:04,610 [PID 9066] INFO  Processed 18279 of 20302 functions
+2025-12-11 14:41:05,041 [PID 9066] INFO  Processed 20302 of 20302 functions
+2025-12-11 14:41:05,041 [PID 9066] PERFORMANCE  Check_TypeCheck: 12.020s
+2025-12-11 14:41:05,041 [PID 9066] MEMORY  Shared memory size post-typecheck (size: 19)
+2025-12-11 14:41:05,041 [PID 9066] INFO  Computing class hierarchy graph...
+2025-12-11 14:41:05,633 [PID 9066] INFO  Computed class hierarchy graph: 0.589s
+2025-12-11 14:41:05,634 [PID 9066] PERFORMANCE  Computed class hierarchy graph: 0.589s
+2025-12-11 14:41:05,634 [PID 9066] INFO  Computing class intervals...
+2025-12-11 14:41:05,655 [PID 9066] INFO  Computed class intervals: 0.018s
+2025-12-11 14:41:05,656 [PID 9066] PERFORMANCE  Computed class intervals: 0.019s
+2025-12-11 14:41:05,707 [PID 9066] INFO  Fetching initial callables to analyze...
+2025-12-11 14:41:06,331 [PID 9066] INFO  Fetched initial callables to analyze: 0.621s
+2025-12-11 14:41:06,332 [PID 9066] PERFORMANCE  Fetched initial callables to analyze (definitions: 54, internals: 14, stubs: 15779): 0.621s
+2025-12-11 14:41:06,332 [PID 9066] INFO  Building a map from callable names to definitions...
+2025-12-11 14:41:06,828 [PID 9066] INFO  Map from callable names to definitions built: 0.500s
+2025-12-11 14:41:06,829 [PID 9066] PERFORMANCE  Map from callable names to definitions built: 0.500s
+2025-12-11 14:41:06,829 [PID 9066] INFO  Parsing taint models...
+2025-12-11 14:41:06,983 [PID 9066] INFO  Finding taint models in `taint`.
+2025-12-11 14:41:07,242 [PID 9066] ERROR Found 4 model verification errors!
+2025-12-11 14:41:07,242 [PID 9066] WARNING Hint: use --no-verify to silence these errors
+2025-12-11 14:45:02,818 [PID 9406] INFO No binary specified, looking for `pyre.bin` in PATH
+2025-12-11 14:45:02,819 [PID 9406] INFO Pyre binary is located at `/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/bin/pyre.bin`
+2025-12-11 14:45:02,819 [PID 9406] INFO Could not determine the number of Pyre workers from configuration. Auto-set the value to 5.
+2025-12-11 14:45:02,820 [PID 9406] INFO No typeshed specified, looking for it...
+2025-12-11 14:45:02,820 [PID 9406] INFO Found: `/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed`
+2025-12-11 14:45:02,823 [PID 9406] INFO Writing arguments into /tmp/pyre_arguments_87tm7p5c.json...
+2025-12-11 14:45:02,823 [PID 9406] DEBUG Arguments:
+{
+  "source_paths": {
+    "kind": "simple",
+    "paths": [
+      "/home/alihassan-2/pyre-check-linux/pyre-check-2/src"
+    ]
+  },
+  "search_paths": [
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stdlib",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/ExifRead",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/PyMySQL",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/PyYAML",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/aiofiles",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/chevron",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/colorama",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/ldap3",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/mysqlclient",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/paramiko",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/psycopg2",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/pycurl",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/python-dateutil",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/pytz",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/regex",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/requests",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/retry",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/tqdm",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv312/lib/pyre_check/typeshed/stubs/ujson"
+  ],
+  "excludes": [],
+  "checked_directory_allowlist": [
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/src"
+  ],
+  "checked_directory_blocklist": [
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/venv.*",
+    "/home/alihassan-2/pyre-check-linux/pyre-check-2/.*site-packages.*"
+  ],
+  "extensions": [],
+  "log_path": "/home/alihassan-2/pyre-check-linux/pyre-check-2/.pyre",
+  "global_root": "/home/alihassan-2/pyre-check-linux/pyre-check-2",
+  "debug": false,
+  "python_version": {
+    "major": 3,
+    "minor": 12,
+    "micro": 3
+  },
+  "shared_memory": {},
+  "parallel": true,
+  "number_of_workers": 5,
+  "infer_self_tito": true,
+  "infer_argument_tito": false,
+  "no_verify": false,
+  "verify_dsl": false,
+  "verify_taint_config_only": false,
+  "strict": false,
+  "taint_model_paths": [
+    "taint"
+  ],
+  "use_cache": false,
+  "build_cache_only": false,
+  "check_invariants": false,
+  "limit_entrypoints": false,
+  "compact_ocaml_heap": false,
+  "saved_state": {
+    "watchman_root": null,
+    "project_name": null,
+    "preset": null,
+    "cache_critical_files": []
+  },
+  "compute_coverage": false
+}
+2025-12-11 14:45:02,866 [PID 9406] PERFORMANCE  Initialized shared memory (heap size: 8589934592, dep table pow: 1, hash table pow: 26): 0.002s
+2025-12-11 14:45:02,867 [PID 9406] PERFORMANCE  Initialized multiprocessing workers (workers: 5): 0.003s
+2025-12-11 14:45:02,867 [PID 9406] INFO  Initializing and verifying taint configuration...
+2025-12-11 14:45:02,867 [PID 9406] INFO  Initialized and verified taint configuration: 0.000s
+2025-12-11 14:45:02,867 [PID 9406] PERFORMANCE  Initialized and verified taint configuration: 0.000s
+2025-12-11 14:45:02,867 [PID 9406] INFO  Verifying model syntax...
+2025-12-11 14:45:02,867 [PID 9406] INFO  Finding taint models in `taint`.
+2025-12-11 14:45:02,868 [PID 9406] INFO  Verified model syntax: 0.000s
+2025-12-11 14:45:02,868 [PID 9406] PERFORMANCE  Verified model syntax: 0.000s
+2025-12-11 14:45:02,868 [PID 9406] INFO  Parsing taint models modes...
+2025-12-11 14:45:02,869 [PID 9406] INFO  Finding taint models in `taint`.
+2025-12-11 14:45:02,869 [PID 9406] INFO  Parsed taint models modes: 0.000s
+2025-12-11 14:45:02,869 [PID 9406] PERFORMANCE  Parsed taint models modes: 0.000s
+2025-12-11 14:45:02,869 [PID 9406] INFO  Building module tracker...
+2025-12-11 14:45:02,910 [PID 9406] PERFORMANCE  Module tracker built: 0.037s
+2025-12-11 14:45:02,911 [PID 9406] PERFORMANCE  Full environment built: 0.037s
+2025-12-11 14:45:02,911 [PID 9406] INFO  Starting type checking...
+2025-12-11 14:45:02,911 [PID 9406] INFO  Found 922 modules
+2025-12-11 14:45:02,911 [PID 9406] INFO  Collecting all definitions...
+2025-12-11 14:45:04,424 [PID 9406] PERFORMANCE  Collected definitions (defines: 20302): 1.517s
+2025-12-11 14:45:04,424 [PID 9406] INFO  Found 20302 functions
+2025-12-11 14:45:04,424 [PID 9406] INFO  Checking 20302 functions...
+2025-12-11 14:45:09,617 [PID 9406] INFO  Processed 2031 of 20302 functions
+2025-12-11 14:45:09,745 [PID 9406] INFO  Processed 4062 of 20302 functions
+2025-12-11 14:45:10,324 [PID 9406] INFO  Processed 6093 of 20302 functions
+2025-12-11 14:45:10,567 [PID 9406] INFO  Processed 8124 of 20302 functions
+2025-12-11 14:45:11,095 [PID 9406] INFO  Processed 10155 of 20302 functions
+2025-12-11 14:45:14,919 [PID 9406] INFO  Processed 12186 of 20302 functions
+2025-12-11 14:45:14,951 [PID 9406] INFO  Processed 14217 of 20302 functions
+2025-12-11 14:45:15,230 [PID 9406] INFO  Processed 16248 of 20302 functions
+2025-12-11 14:45:15,344 [PID 9406] INFO  Processed 18279 of 20302 functions
+2025-12-11 14:45:15,612 [PID 9406] INFO  Processed 20302 of 20302 functions
+2025-12-11 14:45:15,612 [PID 9406] PERFORMANCE  Check_TypeCheck: 11.187s
+2025-12-11 14:45:15,612 [PID 9406] MEMORY  Shared memory size post-typecheck (size: 19)
+2025-12-11 14:45:15,612 [PID 9406] INFO  Computing class hierarchy graph...
+2025-12-11 14:45:16,063 [PID 9406] INFO  Computed class hierarchy graph: 0.444s
+2025-12-11 14:45:16,064 [PID 9406] PERFORMANCE  Computed class hierarchy graph: 0.444s
+2025-12-11 14:45:16,064 [PID 9406] INFO  Computing class intervals...
+2025-12-11 14:45:16,075 [PID 9406] INFO  Computed class intervals: 0.014s
+2025-12-11 14:45:16,075 [PID 9406] PERFORMANCE  Computed class intervals: 0.014s
+2025-12-11 14:45:16,119 [PID 9406] INFO  Fetching initial callables to analyze...
+2025-12-11 14:45:16,736 [PID 9406] INFO  Fetched initial callables to analyze: 0.618s
+2025-12-11 14:45:16,737 [PID 9406] PERFORMANCE  Fetched initial callables to analyze (definitions: 54, internals: 14, stubs: 15779): 0.618s
+2025-12-11 14:45:16,737 [PID 9406] INFO  Building a map from callable names to definitions...
+2025-12-11 14:45:17,176 [PID 9406] INFO  Map from callable names to definitions built: 0.448s
+2025-12-11 14:45:17,176 [PID 9406] PERFORMANCE  Map from callable names to definitions built: 0.448s
+2025-12-11 14:45:17,177 [PID 9406] INFO  Parsing taint models...
+2025-12-11 14:45:17,322 [PID 9406] INFO  Finding taint models in `taint`.
+2025-12-11 14:45:17,365 [PID 9406] INFO  Parsed taint models: 0.184s
+2025-12-11 14:45:17,365 [PID 9406] PERFORMANCE  Parsed taint models (models: 4, queries: 0): 0.184s
+2025-12-11 14:45:17,365 [PID 9406] INFO  Computing inferred models...
+2025-12-11 14:45:17,583 [PID 9406] INFO  Computed inferred models: 0.214s
+2025-12-11 14:45:17,583 [PID 9406] PERFORMANCE  Computed inferred models (models: 83): 0.214s
+2025-12-11 14:45:17,645 [PID 9406] INFO  Computing overrides...
+2025-12-11 14:45:18,490 [PID 9406] WARNING  `object.__eq__` has 106 overrides, this might slow down the analysis considerably.
+2025-12-11 14:45:18,491 [PID 9406] WARNING  `object.__hash__` has 58 overrides, this might slow down the analysis considerably.
+2025-12-11 14:45:18,492 [PID 9406] WARNING  `object.__init__` has 457 overrides, this might slow down the analysis considerably.
+2025-12-11 14:45:18,492 [PID 9406] WARNING  `type.__call__` has 87 overrides, this might slow down the analysis considerably.
+2025-12-11 14:45:18,493 [PID 9406] WARNING  `type.__init__` has 347 overrides, this might slow down the analysis considerably.
+2025-12-11 14:45:18,493 [PID 9406] WARNING  `type.__new__` has 77 overrides, this might slow down the analysis considerably.
+2025-12-11 14:45:18,514 [PID 9406] INFO  Overrides computed: 0.870s
+2025-12-11 14:45:18,514 [PID 9406] PERFORMANCE  Overrides computed: 0.870s
+2025-12-11 14:45:18,514 [PID 9406] INFO  Indexing global constants...
+2025-12-11 14:45:18,903 [PID 9406] INFO  Finished constant propagation analysis: 0.395s
+2025-12-11 14:45:18,903 [PID 9406] PERFORMANCE  Finished constant propagation analysis: 0.395s
+2025-12-11 14:45:18,904 [PID 9406] INFO  Building map from callables to decorators...
+2025-12-11 14:45:18,955 [PID 9406] INFO  Map from callables to decorators built: 0.051s
+2025-12-11 14:45:18,956 [PID 9406] PERFORMANCE  Map from callables to decorators built: 0.051s
+2025-12-11 14:45:18,956 [PID 9406] INFO  Building defines and call graphs of decorated targets...
+2025-12-11 14:45:19,018 [PID 9406] INFO  Defines and call graphs of decorated targets built: 0.058s
+2025-12-11 14:45:19,018 [PID 9406] PERFORMANCE  Defines and call graphs of decorated targets built: 0.058s
+2025-12-11 14:45:19,019 [PID 9406] INFO  Building call graph...
+2025-12-11 14:45:19,142 [PID 9406] INFO  Call graph built: 0.125s
+2025-12-11 14:45:19,143 [PID 9406] PERFORMANCE  Call graph built: 0.125s
+2025-12-11 14:45:19,143 [PID 9406] INFO  Computing dependencies...
+2025-12-11 14:45:19,164 [PID 9406] INFO  Computed dependencies: 0.019s
+2025-12-11 14:45:19,164 [PID 9406] PERFORMANCE  Computed dependencies: 0.019s
+2025-12-11 14:45:19,164 [PID 9406] INFO  Computing higher order call graphs...
+2025-12-11 14:45:19,411 [PID 9406] PERFORMANCE  Recorded initial models: 0.140s
+2025-12-11 14:45:19,412 [PID 9406] INFO  Iteration #0. 14 callables [...]
+2025-12-11 14:45:19,463 [PID 9406] INFO  Processed 14 of 14 callables
+2025-12-11 14:45:19,464 [PID 9406] INFO  Iteration #0, 14 callables, heap size 0.028GB took 0.05s
+2025-12-11 14:45:19,588 [PID 9406] INFO  Dropping decorated targets in models took 0.12s
+2025-12-11 14:45:19,650 [PID 9406] INFO  Computed higher order call graphs: 0.486s
+2025-12-11 14:45:19,650 [PID 9406] PERFORMANCE  Computed higher order call graphs: 0.486s
+2025-12-11 14:45:19,651 [PID 9406] INFO  Computing dependencies from higher order call graphs...
+2025-12-11 14:45:19,682 [PID 9406] INFO  Computed dependencies from higher order call graphs: 0.026s
+2025-12-11 14:45:19,682 [PID 9406] PERFORMANCE  Computed dependencies from higher order call graphs: 0.026s
+2025-12-11 14:45:19,754 [PID 9406] INFO  Purging shared memory...
+2025-12-11 14:45:19,755 [PID 9406] PERFORMANCE  Purged shared memory: 0.003s
+2025-12-11 14:45:19,755 [PID 9406] INFO  Purging shared memory...
+2025-12-11 14:45:19,755 [PID 9406] PERFORMANCE  Purged shared memory: 0.002s
+2025-12-11 14:45:19,755 [PID 9406] INFO  Initializing taint models for parameterized callables...
+2025-12-11 14:45:19,755 [PID 9406] INFO  Initialized taint models for parameterized callables: 0.000s
+2025-12-11 14:45:19,755 [PID 9406] PERFORMANCE  Initialized taint models for parameterized callables: 0.000s
+2025-12-11 14:45:19,755 [PID 9406] INFO  Analysis fixpoint started for 4197 overrides and 22 functions......
+2025-12-11 14:45:20,279 [PID 9406] PERFORMANCE  Recorded initial models: 0.524s
+2025-12-11 14:45:20,280 [PID 9406] INFO  Iteration #0. 14 callables [...]
+2025-12-11 14:45:20,342 [PID 9406] INFO  Processed 3 of 14 callables
+2025-12-11 14:45:20,343 [PID 9406] INFO  Processed 5 of 14 callables
+2025-12-11 14:45:20,343 [PID 9406] INFO  Processed 8 of 14 callables
+2025-12-11 14:45:20,344 [PID 9406] INFO  Processed 11 of 14 callables
+2025-12-11 14:45:20,354 [PID 9406] INFO  Processed 14 of 14 callables
+2025-12-11 14:45:20,355 [PID 9406] INFO  Iteration #0, 14 callables, heap size 0.031GB took 0.07s
+2025-12-11 14:45:20,355 [PID 9406] INFO  Iteration #1. 2 callables [test.add, test.$toplevel]
+2025-12-11 14:45:20,397 [PID 9406] INFO  Processed 2 of 2 callables
+2025-12-11 14:45:20,397 [PID 9406] INFO  Iteration #1, 2 callables, heap size 0.031GB took 0.05s
+2025-12-11 14:45:20,449 [PID 9406] INFO  Found 3 issues
+2025-12-11 14:45:20,449 [PID 9406] INFO  Analysis fixpoint complete: 0.687s
+2025-12-11 14:45:20,450 [PID 9406] PERFORMANCE  Analysis fixpoint complete (iterations: 2, heap size: 31136320, issues: 3): 0.687s
+2025-12-11 14:45:20,450 [PID 9406] PERFORMANCE  Analyze: 17.575s

@@ -1,0 +1,30 @@
+2025-12-11 12:48:32 PERFORMANCE Initialized shared memory (heap size: 8589934592, dep table pow: 27, hash table pow: 26): 0.006s
+2025-12-11 12:48:32 PERFORMANCE Initialized multiprocessing workers (workers: 5): 0.005s
+2025-12-11 12:48:32 INFO Server has started listening on socket `/tmp/pyre_server_a21314d9b3e8aa44.sock`
+2025-12-11 12:48:32 INFO Initializing server state from scratch...
+2025-12-11 12:48:32 INFO Building module tracker...
+2025-12-11 12:48:33 PERFORMANCE Module tracker built: 0.322s
+2025-12-11 12:48:33 PERFORMANCE Full environment built: 0.322s
+2025-12-11 12:48:33 INFO Collecting all definitions...
+2025-12-11 12:48:33 WARNING Parser error in module `venv.lib.python3.12.site-packages.pip._vendor.pyparsing.unicode`: CPython runtime raised a non-syntax exception
+2025-12-11 12:48:19 WARNING Parser error in module `venv.lib64.python3.12.site-packages.pip._vendor.pyparsing.unicode`: CPython runtime raised a non-syntax exception
+2025-12-11 12:48:22 PERFORMANCE Collected definitions (defines: 83859): 30.201s
+2025-12-11 12:48:23 INFO Checking 83859 functions...
+2025-12-11 12:50:11 INFO Server is going down. Cleaning up...
+2025-12-11 12:50:13 INFO Server interrupted with signal `sigterm`
+2025-12-11 12:50:13 INFO Unix.Unix_error(Unix.EINTR, "select", "")
+Raised by primitive operation at Unix in file "unix.ml" (inlined), line 402, characters 0-161
+Called from Hack_procs__Worker.select in file "hack_parallel/hack_parallel/procs/worker.ml", line 329, characters 6-33
+Called from Hack_procs__MultiWorker.multi_threaded_call.collect in file "hack_parallel/hack_parallel/procs/multiWorker.ml", line 70, characters 37-58
+Called from Analysis__TypeEnvironment.populate_for_definitions in file "analysis/typeEnvironment.ml", line 134, characters 4-184
+Called from Analysis__TypeEnvironment.populate_for_modules in file "analysis/typeEnvironment.ml", line 193, characters 2-81
+Called from Analysis__ErrorsEnvironment.check_and_postprocess in file "analysis/errorsEnvironment.ml" (inlined), line 301, characters 2-154
+Called from Server__Start.initialize_server_state.start_from_scratch in file "server/start.ml", line 227, characters 8-339
+Called from Server__Start.with_performance_logging in file "server/start.ml", line 20, characters 2-6
+Called from Server__Start.initialize_server_state.get_initial_state in file "server/start.ml", line 432, characters 8-203
+Called from Server__ExclusiveLock.Lazy.write.f in file "server/exclusiveLock.ml", line 50, characters 6-23
+Called from Server__ExclusiveLock.T.write.(fun) in file "server/exclusiveLock.ml", line 24, characters 8-16
+Called from Lwt.Sequential_composition.try_bind in file "src/core/lwt.ml" (inlined), line 2118, characters 16-20
+Called from Lwt.Sequential_composition.finalize in file "src/core/lwt.ml" (inlined), line 2250, characters 4-114
+Called from Lwt_mutex.with_lock.(fun) in file "src/core/lwt_mutex.ml", line 41, characters 2-54
+

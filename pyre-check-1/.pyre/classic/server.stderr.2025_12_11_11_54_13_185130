@@ -1,0 +1,92 @@
+2025-12-11 11:54:13 PERFORMANCE Initialized shared memory (heap size: 8589934592, dep table pow: 27, hash table pow: 26): 0.004s
+2025-12-11 11:54:13 PERFORMANCE Initialized multiprocessing workers (workers: 5): 0.003s
+2025-12-11 11:54:13 INFO Server has started listening on socket `/tmp/pyre_server_a21314d9b3e8aa44.sock`
+2025-12-11 11:54:13 INFO Initializing server state from scratch...
+2025-12-11 11:54:13 INFO Building module tracker...
+2025-12-11 11:54:14 PERFORMANCE Module tracker built: 0.508s
+2025-12-11 11:54:14 PERFORMANCE Full environment built: 0.508s
+2025-12-11 11:54:14 INFO Collecting all definitions...
+2025-12-11 11:54:14 WARNING Parser error in module `venv.lib.python3.12.site-packages.pip._vendor.pyparsing.unicode`: CPython runtime raised a non-syntax exception
+2025-12-11 11:54:30 WARNING Parser error in module `venv.lib64.python3.12.site-packages.pip._vendor.pyparsing.unicode`: CPython runtime raised a non-syntax exception
+2025-12-11 11:54:32 PERFORMANCE Collected definitions (defines: 83859): 18.103s
+2025-12-11 11:54:32 INFO Checking 83859 functions...
+2025-12-11 11:58:23 PERFORMANCE Long type check of callable (cutoff time: 60, callable: venv.lib.python3.12.site-packages.libcst.codemod.commands.convert_format_to_fstring.ConvertFormatStringCommand.leave_Call)
+2025-12-11 11:58:24 INFO The type check of venv.lib.python3.12.site-packages.libcst.codemod.commands.convert_format_to_fstring.ConvertFormatStringCommand.leave_Call is taking more than 60 seconds (pid = 10972)
+2025-12-11 11:58:40 PERFORMANCE Long type check of callable (cutoff time: 60, callable: venv.lib.python3.12.site-packages.pygments.lexers.find_lexer_class_for_filename)
+2025-12-11 11:59:20 INFO The type check of venv.lib.python3.12.site-packages.pygments.lexers.find_lexer_class_for_filename is taking more than 60 seconds (pid = 10970)
+2025-12-11 12:00:03 PERFORMANCE Long type check of callable (cutoff time: 120, callable: venv.lib.python3.12.site-packages.libcst.codemod.commands.convert_format_to_fstring.ConvertFormatStringCommand.leave_Call)
+2025-12-11 12:00:03 INFO The type check of venv.lib.python3.12.site-packages.libcst.codemod.commands.convert_format_to_fstring.ConvertFormatStringCommand.leave_Call is taking more than 120 seconds (pid = 10972)
+2025-12-11 12:00:20 PROGRESS Processed 4933 of 83859 functions
+2025-12-11 12:01:13 PROGRESS Processed 9866 of 83859 functions
+2025-12-11 12:01:28 PROGRESS Processed 14799 of 83859 functions
+2025-12-11 12:01:50 PROGRESS Processed 19732 of 83859 functions
+2025-12-11 12:01:23 PERFORMANCE Long type check of callable (cutoff time: 240, callable: venv.lib.python3.12.site-packages.libcst.codemod.commands.convert_format_to_fstring.ConvertFormatStringCommand.leave_Call)
+2025-12-11 12:01:23 INFO The type check of venv.lib.python3.12.site-packages.libcst.codemod.commands.convert_format_to_fstring.ConvertFormatStringCommand.leave_Call is taking more than 240 seconds (pid = 10972)
+2025-12-11 12:04:55 PROGRESS Processed 24665 of 83859 functions
+2025-12-11 12:05:30 PROGRESS Processed 29598 of 83859 functions
+2025-12-11 12:05:37 PROGRESS Processed 34531 of 83859 functions
+2025-12-11 12:06:03 PERFORMANCE Long type check of callable (cutoff time: 480, callable: venv.lib.python3.12.site-packages.libcst.codemod.commands.convert_format_to_fstring.ConvertFormatStringCommand.leave_Call)
+2025-12-11 12:06:03 INFO The type check of venv.lib.python3.12.site-packages.libcst.codemod.commands.convert_format_to_fstring.ConvertFormatStringCommand.leave_Call is taking more than 480 seconds (pid = 10972)
+2025-12-11 12:06:13 PROGRESS Processed 39464 of 83859 functions
+2025-12-11 12:10:15 PERFORMANCE Long type check of callable (cutoff time: 60, callable: venv.lib64.python3.12.site-packages.pygments.lexers._php_builtins.get_php_references)
+2025-12-11 12:10:16 INFO The type check of venv.lib64.python3.12.site-packages.pygments.lexers._php_builtins.get_php_references is taking more than 60 seconds (pid = 12365)
+2025-12-11 12:10:56 PERFORMANCE Long type check of callable (cutoff time: 60, callable: smtplib.LMTP.$class_toplevel)
+2025-12-11 12:10:56 INFO The type check of smtplib.LMTP.$class_toplevel is taking more than 60 seconds (pid = 12367)
+2025-12-11 12:11:06 PERFORMANCE Long type check of callable (cutoff time: 60, callable: venv.lib.python3.12.site-packages.pip._vendor.chardet.utf1632prober.UTF1632Prober.approx_16bit_chars)
+2025-12-11 12:11:07 INFO The type check of venv.lib.python3.12.site-packages.pip._vendor.chardet.utf1632prober.UTF1632Prober.approx_16bit_chars is taking more than 60 seconds (pid = 12370)
+2025-12-11 12:11:15 PERFORMANCE Long type check of callable (cutoff time: 120, callable: venv.lib64.python3.12.site-packages.pygments.lexers._php_builtins.get_php_references)
+2025-12-11 12:11:16 INFO The type check of venv.lib64.python3.12.site-packages.pygments.lexers._php_builtins.get_php_references is taking more than 120 seconds (pid = 12365)
+2025-12-11 12:13:36 PERFORMANCE Long type check of callable (cutoff time: 60, callable: venv.lib64.python3.12.site-packages.psutil.Process.as_dict)
+2025-12-11 12:13:36 INFO The type check of venv.lib64.python3.12.site-packages.psutil.Process.as_dict is taking more than 60 seconds (pid = 12362)
+2025-12-11 12:13:39 PERFORMANCE Long type check of callable (cutoff time: 60, callable: paramiko.kex_gss.KexGSSGex.$class_toplevel)
+2025-12-11 12:13:40 INFO The type check of paramiko.kex_gss.KexGSSGex.$class_toplevel is taking more than 60 seconds (pid = 12365)
+2025-12-11 12:14:03 PERFORMANCE Long type check of callable (cutoff time: 960, callable: venv.lib.python3.12.site-packages.libcst.codemod.commands.convert_format_to_fstring.ConvertFormatStringCommand.leave_Call)
+2025-12-11 12:14:03 INFO The type check of venv.lib.python3.12.site-packages.libcst.codemod.commands.convert_format_to_fstring.ConvertFormatStringCommand.leave_Call is taking more than 960 seconds (pid = 10972)
+2025-12-11 12:14:43 PERFORMANCE Long type check of callable (cutoff time: 60, callable: venv.lib.python3.12.site-packages.pip._vendor.chardet.utf1632prober.UTF1632Prober.validate_utf16_characters)
+2025-12-11 12:14:43 INFO The type check of venv.lib.python3.12.site-packages.pip._vendor.chardet.utf1632prober.UTF1632Prober.validate_utf16_characters is taking more than 60 seconds (pid = 12370)
+2025-12-11 12:15:47 PERFORMANCE Long type check of callable (cutoff time: 60, callable: venv.lib64.python3.12.site-packages.pygments.lexers.elm.ElmLexer.$class_toplevel)
+2025-12-11 12:15:47 INFO The type check of venv.lib64.python3.12.site-packages.pygments.lexers.elm.ElmLexer.$class_toplevel is taking more than 60 seconds (pid = 12365)
+2025-12-11 12:16:23 PERFORMANCE Long type check of callable (cutoff time: 120, callable: venv.lib.python3.12.site-packages.pip._vendor.chardet.utf1632prober.UTF1632Prober.validate_utf16_characters)
+2025-12-11 12:16:23 INFO The type check of venv.lib.python3.12.site-packages.pip._vendor.chardet.utf1632prober.UTF1632Prober.validate_utf16_characters is taking more than 120 seconds (pid = 12370)
+2025-12-11 12:18:02 PERFORMANCE Long type check of callable (cutoff time: 60, callable: urllib.parse.DefragResult.$class_toplevel)
+2025-12-11 12:18:03 INFO The type check of urllib.parse.DefragResult.$class_toplevel is taking more than 60 seconds (pid = 12365)
+2025-12-11 12:18:23 PERFORMANCE Long type check of callable (cutoff time: 240, callable: venv.lib.python3.12.site-packages.pip._vendor.chardet.utf1632prober.UTF1632Prober.validate_utf16_characters)
+2025-12-11 12:18:24 INFO The type check of venv.lib.python3.12.site-packages.pip._vendor.chardet.utf1632prober.UTF1632Prober.validate_utf16_characters is taking more than 240 seconds (pid = 12370)
+2025-12-11 12:21:31 PERFORMANCE Long type check of callable (cutoff time: 60, callable: venv.lib.python3.12.site-packages.libcst.metadata.tests.test_scope_provider.ScopeProviderTest.test_get_qualified_names_for_nested_cases)
+2025-12-11 12:21:31 INFO The type check of venv.lib.python3.12.site-packages.libcst.metadata.tests.test_scope_provider.ScopeProviderTest.test_get_qualified_names_for_nested_cases is taking more than 60 seconds (pid = 12365)
+2025-12-11 12:22:23 PERFORMANCE Long type check of callable (cutoff time: 60, callable: venv.lib64.python3.12.site-packages.click.core.batch)
+2025-12-11 12:22:23 INFO The type check of venv.lib64.python3.12.site-packages.click.core.batch is taking more than 60 seconds (pid = 12370)
+2025-12-11 12:24:04 PERFORMANCE Long type check of callable (cutoff time: 120, callable: venv.lib64.python3.12.site-packages.click.core.batch)
+2025-12-11 12:24:05 INFO The type check of venv.lib64.python3.12.site-packages.click.core.batch is taking more than 120 seconds (pid = 12370)
+2025-12-11 12:23:29 PERFORMANCE Long type check of callable (cutoff time: 60, callable: venv.lib.python3.12.site-packages.libcst.metadata.tests.test_scope_provider.ScopeProviderTest.test_lambda_param_scope)
+2025-12-11 12:23:29 INFO The type check of venv.lib.python3.12.site-packages.libcst.metadata.tests.test_scope_provider.ScopeProviderTest.test_lambda_param_scope is taking more than 60 seconds (pid = 12365)
+2025-12-11 12:23:41 PERFORMANCE Long type check of callable (cutoff time: 60, callable: venv.lib.python3.12.site-packages.pygments.lexers.haskell.LiterateLexer.get_tokens_unprocessed)
+2025-12-11 12:23:41 INFO The type check of venv.lib.python3.12.site-packages.pygments.lexers.haskell.LiterateLexer.get_tokens_unprocessed is taking more than 60 seconds (pid = 12362)
+2025-12-11 12:25:59 PERFORMANCE Long type check of callable (cutoff time: 60, callable: venv.lib64.pyre_check.typeshed.stdlib.http.cookiejar.Cookie.$class_toplevel)
+2025-12-11 12:25:59 INFO The type check of venv.lib64.pyre_check.typeshed.stdlib.http.cookiejar.Cookie.$class_toplevel is taking more than 60 seconds (pid = 12362)
+2025-12-11 12:26:03 PERFORMANCE Long type check of callable (cutoff time: 240, callable: venv.lib64.python3.12.site-packages.click.core.batch)
+2025-12-11 12:26:04 INFO The type check of venv.lib64.python3.12.site-packages.click.core.batch is taking more than 240 seconds (pid = 12370)
+2025-12-11 12:28:38 PERFORMANCE Long type check of callable (cutoff time: 60, callable: venv.lib.python3.12.site-packages.libcst.metadata.tests.test_scope_provider.ScopeProviderTest.test_nonlocal_scope_overwrites)
+2025-12-11 12:28:38 INFO The type check of venv.lib.python3.12.site-packages.libcst.metadata.tests.test_scope_provider.ScopeProviderTest.test_nonlocal_scope_overwrites is taking more than 60 seconds (pid = 12365)
+2025-12-11 12:29:23 PERFORMANCE Long type check of callable (cutoff time: 1920, callable: venv.lib.python3.12.site-packages.libcst.codemod.commands.convert_format_to_fstring.ConvertFormatStringCommand.leave_Call)
+2025-12-11 12:29:23 INFO The type check of venv.lib.python3.12.site-packages.libcst.codemod.commands.convert_format_to_fstring.ConvertFormatStringCommand.leave_Call is taking more than 1920 seconds (pid = 10972)
+2025-12-11 12:31:03 PERFORMANCE Long type check of callable (cutoff time: 60, callable: venv.lib.python3.12.site-packages.libcst.metadata.tests.test_scope_provider.ScopeProviderTest.test_ordering_comprehension)
+2025-12-11 12:31:04 INFO The type check of venv.lib.python3.12.site-packages.libcst.metadata.tests.test_scope_provider.ScopeProviderTest.test_ordering_comprehension is taking more than 60 seconds (pid = 12365)
+2025-12-11 12:36:28 INFO Server is going down. Cleaning up...
+2025-12-11 12:36:28 INFO Server interrupted with signal `sigterm`
+2025-12-11 12:36:28 INFO Unix.Unix_error(Unix.EINTR, "select", "")
+Raised by primitive operation at Unix in file "unix.ml" (inlined), line 402, characters 0-161
+Called from Hack_procs__Worker.select in file "hack_parallel/hack_parallel/procs/worker.ml", line 329, characters 6-33
+Called from Hack_procs__MultiWorker.multi_threaded_call.collect in file "hack_parallel/hack_parallel/procs/multiWorker.ml", line 70, characters 37-58
+Called from Analysis__TypeEnvironment.populate_for_definitions in file "analysis/typeEnvironment.ml", line 134, characters 4-184
+Called from Analysis__TypeEnvironment.populate_for_modules in file "analysis/typeEnvironment.ml", line 193, characters 2-81
+Called from Analysis__ErrorsEnvironment.check_and_postprocess in file "analysis/errorsEnvironment.ml" (inlined), line 301, characters 2-154
+Called from Server__Start.initialize_server_state.start_from_scratch in file "server/start.ml", line 227, characters 8-339
+Called from Server__Start.with_performance_logging in file "server/start.ml", line 20, characters 2-6
+Called from Server__Start.initialize_server_state.get_initial_state in file "server/start.ml", line 432, characters 8-203
+Called from Server__ExclusiveLock.Lazy.write.f in file "server/exclusiveLock.ml", line 50, characters 6-23
+Called from Server__ExclusiveLock.T.write.(fun) in file "server/exclusiveLock.ml", line 24, characters 8-16
+Called from Lwt.Sequential_composition.try_bind in file "src/core/lwt.ml" (inlined), line 2118, characters 16-20
+Called from Lwt.Sequential_composition.finalize in file "src/core/lwt.ml" (inlined), line 2250, characters 4-114
+Called from Lwt_mutex.with_lock.(fun) in file "src/core/lwt_mutex.ml", line 41, characters 2-54
+

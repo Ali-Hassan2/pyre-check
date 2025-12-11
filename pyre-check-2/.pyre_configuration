@@ -1,0 +1,8 @@
+{
+  "source_directories": ["src"],
+    "taint_models_path": ["taint"],
+  "ignore_all_errors": [
+    "venv.*",
+    ".*site-packages.*"
+  ]
+}
